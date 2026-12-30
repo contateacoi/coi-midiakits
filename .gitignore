@@ -1,0 +1,13 @@
+# Bundles crus do Claude Design — NUNCA entram no git.
+# O normal é o agente ler o artefato pelo link, sem arquivo nenhum.
+# No fallback, o export é lido de ~/Downloads e só o resultado é commitado.
+exports/
+*.export.html
+*.bundle.html
+
+# Kits em preparação, de talento ainda não anunciado.
+rascunhos/
+
+# Sistema
+.DS_Store
+node_modules/

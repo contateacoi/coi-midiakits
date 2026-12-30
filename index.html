@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casting CÖI</title>
+<style>
+@font-face{font-family:Titulos;src:url(img/39da2666dc7a1069.woff2) format('woff2');font-weight:400 800;font-display:swap}
+@font-face{font-family:Poppins;src:url(img/7e48d54b1df1d3f6.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Poppins;src:url(img/fffe793f52607740.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Poppins;src:url(img/6af69d307c33af0f.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{--roxo:#401461;--escuro:#2b0e47;--lima:#c9f33a;--lado:max(5vw,20px);--titulo:Titulos,Archivo,'Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--roxo);color:#fff;color-scheme:dark;font:400 17px/1.55 Poppins,'Segoe UI',sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+h1,h2,p{margin:0}
+h1,h2{font-family:var(--titulo);font-weight:700;letter-spacing:-.035em;text-wrap:balance}
+:focus-visible{outline:3px solid var(--lima);outline-offset:5px}
+header,main{max-width:calc(1400px + 2*var(--lado));margin:auto;padding-inline:var(--lado)}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:clamp(20px,2.6vw,36px)}
+header img{width:clamp(96px,9vw,124px)}
+header a{font-weight:600;font-size:15px;padding:12px 0}
+header a:hover{color:var(--lima)}
+.abre{display:grid;grid-template-columns:1.5fr 1fr;gap:20px clamp(24px,5vw,80px);align-items:end;padding-block:clamp(12px,2vw,28px) clamp(28px,3.4vw,48px)}
+h1{color:var(--lima);font-size:clamp(2.9rem,7vw,6.2rem);line-height:.95}
+.abre p{font-size:clamp(1.0625rem,1.4vw,1.2rem);max-width:28em}
+.casting{list-style:none;margin:0;padding:0 0 clamp(56px,7vw,104px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(40px,4vw,56px) clamp(14px,1.8vw,28px)}
+.casting li{display:grid}
+.casting a{display:flex;flex-direction:column;border-radius:36px}
+.foto{overflow:hidden;border-radius:clamp(24px,2.6vw,36px);background:var(--escuro)}
+.foto img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .5s cubic-bezier(.32,.72,.35,1)}
+li:first-child .foto{border-top-left-radius:clamp(90px,11vw,160px)}
+li:last-child .foto{border-bottom-right-radius:clamp(90px,11vw,160px)}
+.casting h2{color:var(--lima);font-size:clamp(2rem,3.1vw,2.9rem);line-height:1;margin:24px 0 12px}
+.casting p{max-width:26em}
+.redes{display:flex;flex-wrap:wrap;gap:6px 28px;margin:16px 0 22px;font-size:15px}
+.redes b{display:block;font-size:17px}
+.botao{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 28px;border-radius:99px;font:700 17px/1.2 var(--titulo)}
+.casting .botao{align-self:flex-start;margin-top:auto;background:var(--lima);color:var(--escuro);transition:background .2s}
+@media(hover:hover){.casting a:hover img{transform:scale(1.035)}.casting a:hover .botao{background:#fff}}
+.contato{background:var(--lima);color:var(--escuro);display:grid;grid-template-columns:2.6fr 1fr}
+.contato>div:first-child{padding:clamp(48px,6.5vw,100px) var(--lado);display:grid;gap:26px;justify-items:start}
+.contato h2{font-size:clamp(2.6rem,6vw,5.4rem);line-height:.98}
+.contato p{max-width:32em;font-size:18px}
+.contato .botao{background:var(--roxo);color:#fff}
+.contato .botao+.botao{background:none;color:var(--escuro);box-shadow:inset 0 0 0 2px var(--roxo)}
+.contato :focus-visible{outline-color:var(--roxo)}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.padrao{background:var(--roxo) url(img/8ddb92f08155555a.png) 0 0/240px auto;min-height:180px}
+@media(min-width:700px){.casting li,.casting a{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0}.casting .botao{justify-self:start}}
+@media(min-width:700px) and (max-width:1050px){.casting{grid-template-columns:repeat(3,minmax(0,1fr))}.casting p{font-size:15px}.casting h2{font-size:1.9rem}}
+@media(max-width:699px){.abre,.contato{grid-template-columns:minmax(0,1fr)}.foto img{aspect-ratio:4/5;object-position:50% 20%}}
+@media(max-width:420px){.links .botao{padding-inline:18px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<meta name="description" content="Marketing de influência. Conheça o casting de criadores representados pela CÖI e acesse o mídia kit de cada talento.">
+<link rel="canonical" href="https://coiassessoria.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CÖI Assessoria">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Casting CÖI">
+<meta property="og:description" content="Marketing de influência. Conheça o casting de criadores representados pela CÖI e acesse o mídia kit de cada talento.">
+<meta property="og:url" content="https://coiassessoria.com.br/">
+<meta property="og:image" content="https://coiassessoria.com.br/img/8f750ef0d7c93f73.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Casting CÖI">
+<meta name="twitter:description" content="Marketing de influência. Conheça o casting de criadores representados pela CÖI e acesse o mídia kit de cada talento.">
+<meta name="twitter:image" content="https://coiassessoria.com.br/img/8f750ef0d7c93f73.jpg">
+<meta name="coi:atualizado-em" content="2026-12-30">
+</head>
+<body>
+<header>
+<img src="img/184d4760883865e1.png" width="372" height="247" alt="CÖI, marketing de influência" fetchpriority="high">
+<a href="#contato">Fale com a gente</a>
+</header>
+<main>
+<div class="abre">
+<h1>Conheça o nosso casting</h1>
+<p>Escolha um perfil e abra o mídia kit completo, com números, público, conteúdos e publicidades.</p>
+</div>
+<!-- Para incluir um novo nome, copie um <li> inteiro e troque o link, a foto (3:4) e os textos. -->
+<ul class="casting">
+<li><a href="./rayssa-calazans/">
+<div class="foto"><img src="img/8f750ef0d7c93f73.jpg" width="960" height="1280" alt="Rayssa Calazans sorrindo, de camiseta preta" fetchpriority="high"></div>
+<h2>Rayssa Calazans</h2>
+<p>Criadora de conteúdo. Receitas, treino, vida saudável e beleza.</p>
+<div class="redes"><span><b>+1,5 mi</b>no Instagram</span><span><b>+1,4 mi</b>no TikTok</span></div>
+<span class="botao">Ver mídia kit</span></a></li>
+<li><a href="./deco-passaglia/">
+<div class="foto"><img src="img/47f498b707e407a5.jpg" width="960" height="1280" alt="Deco Passaglia sentado em estúdio, de camiseta branca" loading="lazy" decoding="async"></div>
+<h2>Deco Passaglia</h2>
+<p>Ultramaratonista e atleta híbrido. Esporte, moda e lifestyle.</p>
+<div class="redes"><span><b>185 mil</b>no Instagram</span><span><b>+390 mil</b>no TikTok</span></div>
+<span class="botao">Ver mídia kit</span></a></li>
+<li><a href="./natalia-freitas/">
+<div class="foto"><img src="img/f04ad7c45a148406.jpg" width="960" height="1280" alt="Natália Freitas sorrindo por cima do ombro, de top laranja" loading="lazy" decoding="async"></div>
+<h2>Natália Freitas</h2>
+<p>Fundadora da Natva. Musculação, alimentação, beleza, humor e opinião.</p>
+<div class="redes"><span><b>809 mil</b>no Instagram</span><span><b>1,5 mi</b>no TikTok</span></div>
+<span class="botao">Ver mídia kit</span></a></li>
+</ul>
+</main>
+<section class="contato" id="contato">
+<div>
+<h2>E aí, vamos trabalhar juntos?</h2>
+<p>Conta pra gente o que a sua marca está planejando. A CÖI monta a proposta com formatos, prazos e valores.</p>
+<div class="links">
+<a class="botao" href="https://wa.me/5531984629598" target="_blank" rel="noopener">WhatsApp (31) 98462-9598</a>
+<a class="botao" href="mailto:creator@coiassessoria.com.br">creator@coiassessoria.com.br</a>
+</div>
+</div>
+<div class="padrao" aria-hidden="true"></div>
+</section>
+</body>
+</html>

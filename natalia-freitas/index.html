@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natália Freitas · Mídia kit 2027</title>
+<style>
+:root{
+--coi-purple-900:#2b0e47;
+--coi-purple-800:#3b1361;
+--coi-purple:#401461;
+--coi-purple-700:#4d1c74;
+--coi-purple-600:#5f2a8a;
+--coi-purple-100:#e9ddf5;
+--coi-lime:#c9f33a;
+--coi-lime-600:#a9d61e;
+--coi-lime-100:#f2fcd6;
+--coi-white:#ffffff;
+--coi-black:#141018;
+--coi-ink:#1c1526;
+--coi-gray-700:#6b6274;
+--coi-gray-400:#a79fae;
+--coi-gray-200:#e4dfe9;
+--coi-gray-100:#f4f1f7;
+--coi-success:#3fbf7f;
+--coi-warning:#f2b93d;
+--coi-danger:#ef4d5e;
+--bg-page:var(--coi-gray-100);
+--bg-surface:var(--coi-white);
+--bg-inverse:var(--coi-purple);
+--surface-card:var(--coi-white);
+--surface-brand:var(--coi-purple);
+--text-body:var(--coi-ink);
+--text-muted:var(--coi-gray-700);
+--text-on-brand:var(--coi-white);
+--text-accent:var(--coi-lime-600);
+--border-default:var(--coi-gray-200);
+--border-strong:var(--coi-purple);
+--accent:var(--coi-lime);
+--accent-strong:var(--coi-lime-600);
+}
+@font-face{font-family:'Baloo 2';font-style:normal;font-weight:400 800;font-display:swap;src:url('../assets/fonts/Baloo2-Variable.woff2') format('woff2');}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:400 700;font-display:swap;src:url('../assets/fonts/Caveat-Variable.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url('../assets/fonts/Poppins-Regular.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url('../assets/fonts/Poppins-Medium.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url('../assets/fonts/Poppins-SemiBold.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url('../assets/fonts/Poppins-Bold.woff2') format('woff2');}
+:root{
+--font-display:'Baloo 2',ui-rounded,'Segoe UI',sans-serif;
+--font-script:'Caveat','Segoe UI',cursive;
+--font-body:'Poppins','Segoe UI',sans-serif;
+--text-display-1:clamp(2.75rem,5vw,4.5rem);
+--text-display-2:clamp(2.25rem,4vw,3.25rem);
+--text-h1:2.25rem;
+--text-h2:1.75rem;
+--text-h3:1.375rem;
+--text-lead:1.25rem;
+--text-body-lg:1.0625rem;
+--text-body:0.9375rem;
+--text-small:0.8125rem;
+--text-caption:0.6875rem;
+--leading-tight:1.08;
+--leading-snug:1.25;
+--leading-normal:1.5;
+--leading-relaxed:1.65;
+--weight-regular:400;
+--weight-medium:500;
+--weight-semibold:600;
+--weight-bold:700;
+--weight-black:800;
+--tracking-tight:-0.01em;
+--tracking-normal:0em;
+--tracking-wide:0.04em;
+--tracking-wider:0.12em;
+}
+:root{
+--space-1:4px;
+--space-2:8px;
+--space-3:12px;
+--space-4:16px;
+--space-5:20px;
+--space-6:24px;
+--space-8:32px;
+--space-10:40px;
+--space-12:48px;
+--space-16:64px;
+--space-20:80px;
+--space-24:96px;
+--space-32:128px;
+--container-max:1200px;
+--container-pad:24px;
+}
+:root{
+--radius-sm:8px;
+--radius-md:14px;
+--radius-lg:22px;
+--radius-pill:999px;
+--radius-blob:42% 58% 61% 39%/45% 40% 60% 55%;
+--shadow-sm:0 2px 6px rgba(43,14,71,0.08);
+--shadow-md:0 8px 24px rgba(43,14,71,0.14);
+--shadow-lg:0 20px 48px rgba(43,14,71,0.22);
+--shadow-inset:inset 0 1px 2px rgba(20,16,24,0.12);
+--ease-standard:cubic-bezier(.32,.72,.35,1);/* @kind other */
+--ease-bounce:cubic-bezier(.34,1.56,.64,1);/* @kind other */
+--duration-fast:120ms;/* @kind other */
+--duration-base:200ms;/* @kind other */
+--duration-slow:360ms;/* @kind other */
+--focus-ring:0 0 0 3px rgba(201,243,58,0.55);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--font-body);color:var(--text-body);background:var(--bg-page);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--font-display);margin:0;letter-spacing:var(--tracking-tight)}
+p{margin:0}
+a{color:var(--coi-purple);text-decoration:none}
+a:hover{color:var(--coi-purple-600);text-decoration:underline}
+::selection{background:var(--coi-lime);color:var(--coi-purple-900)}
+</style>
+<style>
+#inicio{--coi-purple:#0b3f8c;--coi-purple-900:#0b3f8c;--coi-purple-600:#7ac0ff;--coi-purple-100:#cce8f9;--coi-lime:#cce8f9;--coi-gray-100:#fdf6f2;--coi-ink:#0b3f8c;--coi-gray-700:#0b3f8c;--coi-gray-400:#a9bfd4;--coi-black:#fdf6f2}
+.nf-tag{display:inline-flex;align-items:center;gap:9px;min-height:40px;box-sizing:border-box;padding:7px 24px 10px 20px;background:url('img/43ebbe4a97a309a2.svg') 0 0/100% 100% no-repeat;color:#ffeddd;font:600 19px/1.2 var(--font-body)}.nf-tag b{font-weight:700}
+.nf-claro .nf-tag{background-image:url('img/3e924863e49a0690.svg');color:#7a2900}
+.nf-icones{display:flex;flex-wrap:wrap;gap:14px}.nf-icones img{display:block;width:60px;height:auto}
+.nf-fotos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,24px);margin-top:clamp(32px,5vw,72px)}.nf-fotos img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:clamp(20px,2.4vw,32px)}
+@media (max-width:800px){.nf-fotos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.k-casos{row-gap:34px}@media (min-width:800px){.k-cinco.k-casos{grid-template-columns:repeat(6,minmax(0,1fr))}}@media (max-width:799px){.k-casos{grid-template-rows:auto auto}}
+@font-face{font-family:'Natva Titulos';src:local('Brandon Grotesque Bold'),local('BrandonGrotesque-Bold');font-weight:400 900}
+@font-face{font-family:'Jost Titulos';src:url('img/3b5fb1c2cd8eaf91.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Archivo Titulos';src:url('img/39da2666dc7a1069.woff2') format('woff2');font-weight:400 800;font-display:swap}
+body{margin:0}
+a{color:#0b3f8c}a:hover{color:#0b3f8c}
+.k-sec{padding:clamp(56px,6vw,96px) clamp(12px,4.4vw,64px);scroll-margin-top:64px}
+.k-panel{border-radius:clamp(22px,2.6vw,36px);padding:clamp(28px,4.6vw,64px) clamp(20px,4.4vw,64px);scroll-margin-top:72px}
+.k-num{display:inline-flex;align-items:center;height:28px;padding:0 10px;border-radius:8px;font:700 14px/1 var(--font-body)}
+.k-lab{font:600 14px/1.3 var(--font-body)}
+.k-h2{font: 600 clamp(2.25rem,5vw,4.25rem)/1.02 var(--font-display);letter-spacing:-.035em;text-wrap:balance}
+.k-card{display:flex;flex-direction:column;gap:12px;text-decoration:none}
+.k-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;transition:transform .2s cubic-bezier(.32,.72,.35,1)}
+.k-card:hover{text-decoration:none}.k-card:hover img{transform:translateY(-4px)}
+.k-phone{display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:transform .2s cubic-bezier(.32,.72,.35,1)}.k-phone:hover{text-decoration:none;transform:translateY(-4px)}
+.k-big{font: 600 clamp(1.5rem,2.3vw,2rem)/1 var(--font-display);letter-spacing:-.025em}
+.k-sm{font:400 13px/1.5 var(--font-body)}
+.k-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 28px;border-radius:999px;font:700 16px/1.2 var(--font-display);text-decoration:none}
+.k-btn:hover{text-decoration:none;filter:brightness(1.06)}
+.k-logo{display:flex;align-items:center;justify-content:center;height:72px}
+.k-logo img{display:block;max-width:min(132px,78%);max-height:60px}
+@media (min-width:700px){.k-just{text-align:justify;text-align-last:left;hyphens:manual}}
+.k-home{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 4px;font:600 14px/1 var(--font-body);white-space:nowrap;text-decoration:none}.k-home b{font-size:20px}.k-home:hover{text-decoration:underline}@media (max-width:699px){.k-home span{display:none}}
+button:focus-visible{outline:3px solid #0b3f8c;outline-offset:3px}
+.k-track{transition:transform .6s cubic-bezier(.32,.72,.35,1)}@media (prefers-reduced-motion:reduce){.k-track{transition:none}}
+.k-mid{font: 600 clamp(1.3rem,1.8vw,1.6rem)/1.05 var(--font-display);letter-spacing:-.025em}
+.k-capa{display:grid;grid-template-columns:1fr 1.05fr}.k-capa>.k-img{display:block;width:100%;height:100%;min-height:0;object-fit:cover;object-position:50% 30%}
+@media (min-width:801px){.k-capa{min-height:min(62vw,860px)}.k-capa>.k-img{height:0;min-height:100%}}
+@media (max-width:800px){.k-capa{grid-template-columns:minmax(0,1fr)}.k-capa>.k-img{height:auto;aspect-ratio:3/4}}
+.k-fotos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}
+.k-fotos>div{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:clamp(18px,2.2vw,32px)}
+.k-fotos>div:first-child{border-top-left-radius:clamp(56px,9vw,130px)}.k-fotos>div:last-child{border-bottom-right-radius:clamp(56px,9vw,130px)}
+.k-tt{position:relative;overflow:hidden}.k-tt>img{display:block;object-fit:cover;object-position:50% 12%}
+@media (min-width:900px){.k-tt{padding-right:calc(29% + clamp(28px,4vw,56px))}.k-tt>img{position:absolute;right:0;top:0;width:29%;height:100%;border-top-left-radius:130px}}
+@media (max-width:899px){.k-tt>img{order:-1;width:100%;aspect-ratio:4/3;border-radius:20px;border-top-left-radius:90px}}
+.k-tres{grid-template-columns:repeat(3,minmax(0,1fr))}.k-tres img{aspect-ratio:1}
+@media (max-width:599px){.k-tres img:first-child{grid-column:span 2;aspect-ratio:4/3;object-position:50% 10%}.k-fotos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.k-band{border-radius:clamp(22px,2.6vw,36px);padding:clamp(24px,3vw,44px) clamp(20px,3.4vw,52px);display:grid;grid-template-columns:minmax(264px,.85fr) 2.4fr;gap:clamp(24px,3.4vw,56px);align-items:center}
+.k-info{display:flex;flex-direction:column;gap:16px;min-width:0}
+.k-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.5vw,22px);min-width:0;align-items:start}
+.k-row .k-phone{gap:6px}
+@media (max-width:899px){.k-band{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:599px){.k-row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:44%;overflow-x:auto;scroll-snap-type:x proximity;margin-right:-20px;padding:4px 20px 10px 0}.k-row .k-phone{scroll-snap-align:start}}
+.k-cinco{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.6vw,24px);min-width:0;align-items:start}.k-dados{display:flex;flex-direction:column;margin-top:6px}.k-dado{display:flex;justify-content:space-between;gap:6px;padding:6px 0;border-top:1px solid rgba(255,255,255,.28);font:400 12.5px/1.4 var(--font-body);white-space:nowrap}
+.k-cat{margin-top:8px;min-height:2.2em;font: 600 clamp(1.0625rem,1.4vw,1.3rem)/1.1 var(--font-display);letter-spacing:-.02em}
+@media (max-width:799px){.k-cinco{gap:16px;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:clamp(140px,30%,220px);overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;margin-right:-20px;padding:4px 20px 10px 2px}.k-cinco .k-phone{scroll-snap-align:start}}
+.am-c{display:flex;flex-direction:column;gap:clamp(22px,2.6vw,36px)}.am-c+.am-c{margin-top:clamp(20px,3vw,44px)}
+.am-h{position:relative;display:grid;align-items:center;gap:clamp(20px,4vw,64px);border-radius:clamp(22px,2.6vw,36px);color:#0b3f8c}
+.am-e{background:#cce8f9;grid-template-columns:1.25fr 1fr;margin-top:clamp(30px,5vw,70px)}.am-n{background:#fce9de;grid-template-columns:1fr 1.25fr}
+.am-t{display:flex;flex-direction:column;gap:18px;min-width:0;padding:clamp(28px,4.4vw,64px) clamp(20px,4.4vw,64px)}.am-n .am-t{padding-left:0}
+.am-t h3{margin:0;font:600 clamp(2.6rem,6vw,5.2rem)/.95 var(--font-display);letter-spacing:-.04em}.am-e h3{color:#0b3f8c}.am-n h3{color:#b84300}
+.am-t p{margin:0;max-width:30em;font-size:clamp(1rem,1.3vw,1.125rem);line-height:1.55;text-wrap:pretty}.am-p{font:600 15px/1.3 var(--font-body)}
+.am-ds{display:flex;flex-wrap:wrap;gap:18px clamp(20px,2.6vw,40px);margin-top:6px}.am-d{display:flex;flex-direction:column;gap:6px;max-width:9.5em}.am-d strong{font:600 clamp(1.7rem,2.8vw,2.4rem)/1 var(--font-display);letter-spacing:-.03em;white-space:nowrap}.am-d span{font:400 14px/1.4 var(--font-body)}
+.am-f{position:relative;align-self:stretch;min-height:380px}.am-f::before{content:"";position:absolute;left:4%;right:12%;bottom:0;top:8%;background:#7ac0ff;border-radius:999px 999px 0 0}.am-f img{position:absolute;bottom:0;left:46%;transform:translateX(-50%);height:calc(100% + clamp(30px,5vw,70px));width:auto;max-width:none}
+.am-g{align-self:stretch;min-height:380px}.am-g img{display:block;width:100%;height:100%;object-fit:cover;border-radius:clamp(22px,2.6vw,36px) 46% 46% clamp(22px,2.6vw,36px)}
+@media (max-width:799px){.am-h{grid-template-columns:minmax(0,1fr);gap:0}.am-n .am-t{padding-left:20px}.am-f{height:400px;margin-top:20px}.am-g{height:340px;min-height:0}.am-g img{border-radius:22px 22px 50% 50%/22px 22px 18% 18%}}
+.k-row{scrollbar-width:none}
+.k-tit{font:600 15px/1.25 var(--font-body);margin-top:2px;min-height:2.5em}
+@media (min-width:600px){.k-n2 .k-row{grid-template-columns:repeat(2,minmax(0,1fr))}.k-n3 .k-row,.k-n6 .k-row{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}}
+@media (min-width:900px){.k-n1{grid-template-columns:4.8fr 1fr}.k-n1 .k-row{grid-template-columns:minmax(0,1fr)}.k-n2{grid-template-columns:1.6fr 1fr}.k-n3,.k-n6{grid-template-columns:1fr 1.25fr}}
+@media (min-width:600px) and (max-width:899px){.k-n2 .k-row{max-width:420px}}
+.n-dona{position:relative;overflow:hidden;border-radius:clamp(56px,10vw,140px) 28px 0 0}.n-dona img{display:block;width:100%;height:auto}.n-tag{position:absolute;left:clamp(44px,6.4vw,92px);top:clamp(24px,5.4vw,76px);display:flex;align-items:center;gap:10px}
+.nv-onda{position:absolute;left:0;bottom:-1px;display:block;width:100%;height:clamp(36px,8vw,104px)}
+.nv-corpo{position:relative;overflow:hidden;background:#fffaf0;color:#2d2b2b;padding:clamp(20px,3vw,40px) clamp(20px,5vw,72px) clamp(90px,14vw,190px)}
+.nv-corpo>*{position:relative}.nv-corpo>.nv-laco{position:absolute;inset:0;width:100%;height:100%}.nv-corpo>.nv-onda{position:absolute}
+.nv-a,.nv-b{display:grid;align-items:center;gap:clamp(28px,5vw,80px)}.nv-a{grid-template-columns:1.1fr 1fr}.nv-b{grid-template-columns:1fr 1.15fr;margin-top:clamp(40px,6vw,88px)}
+.nv-txt{display:flex;flex-direction:column;align-items:flex-start;gap:16px;min-width:0;font-size:17px;line-height:1.6}.nv-txt p{margin:0;max-width:31em}.nv-txt .k-btn{margin-top:14px}
+.nv-txt .nv-lead{font:700 clamp(1.5rem,2.55vw,2.125rem)/1.24 'Natva Titulos','Jost Titulos','Century Gothic',Arial,sans-serif;letter-spacing:-.01em;color:#b84300;margin-bottom:8px}
+.nv-txt h3{margin:0;color:#b84300;font:700 clamp(2.25rem,4.5vw,3.75rem)/1.04 'Natva Titulos','Jost Titulos','Century Gothic',Arial,sans-serif;letter-spacing:-.02em;max-width:11em}
+.nv-pop{position:relative;overflow:hidden;width:min(100%,480px);justify-self:center;aspect-ratio:1/1.2;border-radius:0 0 999px 999px}.nv-pop:before{content:"";position:absolute;left:0;bottom:0;width:100%;aspect-ratio:1;border-radius:50%;background:var(--bola)}.nv-pop img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:100%;width:auto;max-width:none}
+.nv-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(18px,2.4vw,32px);margin-top:18px}.nv-nums>div{font-size:15px;line-height:1.45}.nv-nums strong{display:block;font:700 clamp(2rem,3.5vw,3rem)/1 'Natva Titulos','Jost Titulos','Century Gothic',Arial,sans-serif;letter-spacing:-.02em;color:#b84300;margin-bottom:10px;white-space:nowrap}
+.nv-fotos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.8vw,26px);margin-top:clamp(56px,8vw,112px)}.nv-fotos img{display:block;width:100%;aspect-ratio:1/1.5;object-fit:cover;border-radius:999px}.nv-fotos img:nth-child(even){transform:translateY(clamp(16px,3vw,40px))}
+.nv-prod{background:#f26522;color:#fff1e4;border-radius:0 0 clamp(56px,10vw,140px) 28px;padding:clamp(8px,1vw,16px) clamp(20px,5vw,72px) clamp(56px,7vw,96px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px)}
+.nv-prod article{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;font-size:18.5px;font-weight:500;line-height:1.5}.nv-prod h3{margin:0;color:#fff;font:700 clamp(1.9rem,2.9vw,2.5rem)/1.1 'Natva Titulos','Jost Titulos','Century Gothic',Arial,sans-serif;letter-spacing:-.02em}.nv-prod span{max-width:17em}
+.nv-vit{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;height:clamp(290px,26vw,330px);width:100%;margin-bottom:20px}.nv-vit:before{content:"";position:absolute;left:50%;top:50%;width:min(100%,310px);aspect-ratio:1;border-radius:50%;background:#fff0c4;transform:translate(-50%,-50%)}.nv-vit img{position:relative;display:block;min-width:0;max-width:44%;max-height:92%;filter:drop-shadow(0 12px 14px rgba(90,30,0,.22));object-fit:contain}
+.nv-vit.nv-tres{width:min(100%,340px)}.nv-tres img{position:absolute;width:49%;max-width:none;max-height:none}.nv-tres img:nth-child(1){left:25.5%;top:0}.nv-tres img:nth-child(2){left:0;bottom:0;transform:rotate(-5deg)}.nv-tres img:nth-child(3){right:0;bottom:0;transform:rotate(5deg)}
+@media (max-width:800px){.nv-a,.nv-b,.nv-prod{grid-template-columns:minmax(0,1fr)}.nv-pop{width:min(100%,340px)}.nv-b .nv-pop{order:2}.nv-fotos{display:flex;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding:0 20px 40px 0}.nv-fotos img{flex:0 0 46%;width:46%;min-width:0}.nv-prod{gap:44px}.nv-nums{grid-template-columns:minmax(0,1fr)}.nv-nums strong{font-size:2.5rem}}
+.k-pat{background:#fdf6f2 url('img/3e8b35f87fb83909.svg') 50% 50%/cover}
+.fx{position:relative;padding:clamp(48px,6vw,88px) max(clamp(20px,5.4vw,80px),calc((100% - 1320px)/2)) clamp(96px,13vw,176px);scroll-margin-top:56px;box-sizing:border-box}
+.fx-baixo{padding-bottom:clamp(56px,7vw,96px)}.fx>*{position:relative}.fx>.w,.k-ct>.w{position:absolute;left:0;bottom:calc(100% - 1px);display:block;width:100%;height:clamp(36px,8vw,104px);pointer-events:none}
+.fx>.fita{position:absolute;inset:0;overflow:hidden;pointer-events:none}.fita svg{display:block;width:100%;height:100%}@media (max-width:899px){.fx>.fita{display:none}}
+.cw{--coi-purple:#c24a00;--coi-ink:#5a5350;--coi-purple-900:#5a5350;--coi-gray-700:#5a5350;color:#5a5350!important}.cw h2,.cw h3,.cw .k-big,.cw .k-mid,.cw .am-d strong,.cw strong[style*="clamp"]{color:#c24a00!important}.cw .am-h{color:#5a5350}.cl{--coi-purple:#1f6fb8;--coi-ink:#4f575f;--coi-purple-900:#4f575f;--coi-gray-700:#4f575f;color:#4f575f!important}.cl h2,.cl h3,.cl .k-big,.cl .k-mid,.cl .am-d strong,.cl strong[style*="clamp"]{color:#1f6fb8!important}.cl .am-h{color:#4f575f}.cw-tag{--coi-purple:#ff882b}.cw-tag span{color:#4f1b00!important}
+#tiktok h2,#tiktok strong,.k-azul h3,#contato h2{color:#fff!important}.cw h2.t-azul{color:#1f6fb8!important}.cb{--coi-black:#cce8f9;--coi-purple:#1f6fb8;--coi-ink:#565c63;--coi-purple-900:#565c63;color:#565c63}.cb h2,.cb h3,.cb .k-mid,.cb .am-d strong{color:#1f6fb8!important}
+.ab-t{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:clamp(28px,4.4vw,56px);align-items:center}.ab-t h2{margin:0;font-size:clamp(2.6rem,6.8vw,6rem);line-height:.98;text-wrap:wrap}.ab-b{margin:34px 0 0 -6px;max-width:23em;box-sizing:border-box;padding:22px 44px 30px 34px;background:url('img/bc7b0672fd1fd1f0.svg') 0 0/100% 100% no-repeat;color:#1b5c98;font:600 clamp(1.1rem,1.85vw,1.5rem)/1.3 var(--font-display);letter-spacing:-.015em}.ab-p{margin:30px 0 0;max-width:36em;font-size:clamp(1.0625rem,1.4vw,1.2rem);line-height:1.6;text-wrap:pretty}
+.ab-f{position:relative;height:clamp(560px,60vw,800px);border-radius:999px;background:#7ac0ff;overflow:hidden}.ab-f img{position:absolute;left:47%;bottom:0;height:96%;width:auto;max-width:none;transform:translateX(-50%)}
+.ab-c{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(24px,3.8vw,48px);align-items:center;margin-top:clamp(20px,3vw,40px)}.ab-c h3{margin:0;font:600 clamp(2.6rem,4.9vw,4.4rem)/1.05 var(--font-display);letter-spacing:-.035em}.ab-c p{margin:0;max-width:26em;font-size:15px;line-height:1.55}.ab-c .am-ds{margin:0;flex-wrap:nowrap;gap:clamp(16px,2vw,28px)}.ab-c .am-d{max-width:7.8em}
+@media (max-width:899px){.ab-t{grid-template-columns:minmax(0,1fr)}.ab-f{height:auto;aspect-ratio:.62;width:min(100%,360px);justify-self:center}.ab-c{grid-template-columns:minmax(0,1fr);gap:16px}.ab-c .am-ds{flex-wrap:wrap}.ab-b{margin-left:0;padding:18px 28px 26px 26px}}
+.s-lar .am-h{color:#4f1b00}.s-lar .k-mid{color:#fff!important;font-weight:700;font-size:clamp(1.5rem,2.3vw,2rem)}.s-lar .k-sm{font-weight:500}.s-lar .k-tit,.s-lar .k-cat{color:#ffeeda!important;font-weight:700}.s-lar .k-tit{font-size:16.5px}.s-lar h2,.s-lar .k-big,.s-lar .am-n h3,.s-lar .am-d strong{color:#fff!important}.s-lar .k-big{font-weight:700}
+.nf-fotos img{aspect-ratio:1/1.45;border-radius:999px}.nf-fotos{padding-bottom:clamp(16px,3vw,40px)}.nf-fotos img:nth-child(even){transform:translateY(clamp(16px,3vw,40px))}
+.k-grupo{display:flex;flex-direction:column;gap:clamp(56px,7vw,96px)}.k-grupo .k-band{padding:0;border-radius:0}
+@media (min-width:900px){.k-inv>.k-info{order:2}.k-inv.k-n2{grid-template-columns:1fr 1.6fr}.k-inv.k-n3{grid-template-columns:1.25fr 1fr}.k-inv>.k-info{padding-left:clamp(0px,2vw,32px)}}
+.am-e,.am-n{background:none;border-radius:0;margin-top:0}.am-t{padding:0}
+.am-f{align-self:center;justify-self:center;width:min(100%,440px);min-height:0;aspect-ratio:1/1.2;overflow:hidden;border-radius:0 0 999px 999px}.am-f::before{left:0;right:0;top:auto;bottom:0;aspect-ratio:1;border-radius:50%}.am-f img{left:50%;height:100%}
+.am-g{align-self:center;justify-self:center;width:min(100%,440px);min-height:0;aspect-ratio:1}.am-g img{border-radius:50%}
+.k-logo img{mix-blend-mode:multiply}
+.k-ct{position:relative;display:grid;grid-template-columns:1.6fr 1fr;scroll-margin-top:56px}.k-ctx{position:relative;padding:clamp(48px,6vw,88px) clamp(20px,4vw,56px) clamp(48px,6vw,88px) max(clamp(20px,5.4vw,80px),calc((100vw - 1320px)/2))}#contato .k-ctp{background:url('img/ec6ce66a63986da1.svg') 50% 50%/cover;min-height:170px}@media (min-width:800px){#contato .k-ctp{-webkit-mask-image:linear-gradient(to right,transparent,#000 24%);mask-image:linear-gradient(to right,transparent,#000 24%)}}.k-azul .k-mid{color:#0b3f8c!important}
+@media (max-width:799px){.k-ct{grid-template-columns:minmax(0,1fr)}.am-n .am-t{padding-left:0}.am-f{height:auto;margin-top:8px;width:min(100%,320px)}.am-g{height:auto;width:min(100%,320px)}.am-g img{border-radius:50%}}
+a:focus-visible{outline:3px solid #0b3f8c;outline-offset:3px}
+</style>
+<meta name="description" content="Fundadora da Natva. Musculação, alimentação, beleza, humor e opinião. 809 mil seguidores no Instagram e 1,5 milhão no TikTok.">
+<link rel="canonical" href="https://coiassessoria.com.br/natalia-freitas/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CÖI Assessoria">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Natália Freitas · Mídia kit 2027">
+<meta property="og:description" content="Fundadora da Natva. Musculação, alimentação, beleza, humor e opinião. 809 mil seguidores no Instagram e 1,5 milhão no TikTok.">
+<meta property="og:url" content="https://coiassessoria.com.br/natalia-freitas/">
+<meta property="og:image" content="https://coiassessoria.com.br/natalia-freitas/img/c5d72cf2faf8ac6c.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Natália Freitas · Mídia kit 2027">
+<meta name="twitter:description" content="Fundadora da Natva. Musculação, alimentação, beleza, humor e opinião. 809 mil seguidores no Instagram e 1,5 milhão no TikTok.">
+<meta name="twitter:image" content="https://coiassessoria.com.br/natalia-freitas/img/c5d72cf2faf8ac6c.jpg">
+<meta name="coi:atualizado-em" content="2026-12-30">
+<style>
+.coi-tag{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;
+  font-family:var(--font-body);font-weight:500;font-size:var(--text-small);
+  background:var(--coi-purple);color:#fff;border:2px solid var(--coi-purple)}
+.k-track{scrollbar-width:none;-ms-overflow-style:none}
+.k-track::-webkit-scrollbar{display:none}
+.k-slide{scroll-snap-align:center;scroll-margin-top:90px}
+.k-dots{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.k-dot{display:grid;place-items:center;width:30px;height:30px;border-radius:999px;
+  border:1px solid var(--coi-gray-200);background:var(--coi-white);color:var(--coi-gray-700);
+  font:600 12px/1 var(--font-body);text-decoration:none;font-variant-numeric:tabular-nums}
+.k-dot:hover{background:var(--coi-lime);border-color:var(--coi-lime);color:var(--coi-ink)}
+.k-dot:focus-visible{outline:2px solid var(--coi-purple);outline-offset:2px}
+.coi-atualizado{font:400 12px/1.4 var(--font-body);color:var(--coi-gray-700);
+  text-align:center;padding:0 0 28px}
+@media print{
+  .k-dots{display:none}
+  .k-track{overflow:visible!important;display:block!important}
+  .k-slide{page-break-inside:avoid;max-width:420px;margin:0 auto 12px}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:10px;color:#666}
+}
+@media (prefers-reduced-motion:reduce){.k-track{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div id="inicio" style="--font-display: 'Poppins', 'Segoe UI', Arial, sans-serif; background: var(--coi-gray-100); color: var(--coi-ink); font-family: var(--font-body); min-height: 100%; overflow-x: clip">
+
+<header style="position: sticky; top: 0; z-index: 5; background: var(--coi-gray-100); display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 10px clamp(16px, 3vw, 40px)">
+<div style="display: flex; align-items: center; gap: clamp(10px, 1.4vw, 20px); flex: 0 0 auto"><a class="k-home" href="../" aria-label="Voltar para o casting da CÖI" style="color: #c24a00"><b aria-hidden="true">←</b><span>Casting</span></a><a href="#inicio" style="display: block; padding: 10px 0; flex: 0 0 auto"><img src="img/94de1206585d70b4.svg" alt="Natália Freitas" style="display: block; height: 26px; width: auto" fetchpriority="high"></a></div>
+<nav aria-label="Seções" style="display: flex; gap: clamp(16px, 2.2vw, 32px); overflow-x: auto; white-space: nowrap; font-size: 14px; font-weight: 500">
+<a href="#sobre" style="padding: 12px 0; color: #5a5350">Sobre</a>
+<a href="#numeros" style="padding: 12px 0; color: #5a5350">Números</a>
+<a href="#publico" style="padding: 12px 0; color: #5a5350">Público</a>
+<a href="#conteudos" style="padding: 12px 0; color: #5a5350">Conteúdos</a>
+<a href="#natva" style="padding: 12px 0; color: #5a5350">Natva</a>
+<a href="#publicidades" style="padding: 12px 0; color: #5a5350">Publicidades</a>
+<a href="#marcas" style="padding: 12px 0; color: #5a5350">Marcas</a>
+<a href="#contato" style="padding: 12px 0; color: #c24a00; font-weight: 700">Contato</a>
+</nav>
+</header>
+
+<main>
+
+<section aria-label="Capa" class="k-capa" style="background: #7ac0ff; color: #0b3f8c; overflow: hidden">
+<img class="k-img" src="img/c5d72cf2faf8ac6c.jpg" alt="Natália Freitas piscando e sorrindo" style="object-position: 100% 30%" fetchpriority="high">
+<div style="position: relative; min-width: 0; box-sizing: border-box; padding: clamp(28px, 4.4vw, 60px) clamp(20px, 5vw, 72px) clamp(84px, 11vw, 150px); display: flex; flex-direction: column; justify-content: space-between; gap: 48px; overflow: hidden">
+<img aria-hidden="true" src="img/775745869f8ec46a.svg" alt="" style="position: absolute; left: 11%; top: -6%; width: 150%; max-width: none; height: auto; opacity: .15; transform: rotate(-14deg)" loading="lazy" decoding="async">
+<div style="position: relative; display: flex; align-items: center; justify-content: space-between; gap: 20px">
+<span style="font-weight: 600; font-size: 15px">Mídia kit 2027</span>
+<img src="img/ea13680bfcb08052.png" alt="CÖI, marketing de influência" style="display: block; width: clamp(96px, 9vw, 124px); margin-right: -6px; filter: brightness(0) invert(1)" loading="lazy" decoding="async">
+</div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 26px">
+<h1 style="margin: 0"><img src="img/3b23b0b13b6d65f5.svg" alt="Natália Freitas" style="display: block; width: min(100%, 460px); height: auto" loading="lazy" decoding="async"></h1>
+<p style="margin: 0; max-width: 30em; font-size: clamp(1.0625rem, 1.5vw, 1.25rem); line-height: 1.55">Criadora de conteúdo e fundadora da Natva.<br>Musculação, alimentação, beleza, humor e opinião.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="k-btn" href="#conteudos" style="background: #0b3f8c; color: #fff">Conheça o trabalho</a>
+<a class="k-btn" href="#numeros" style="color: #0b3f8c; box-shadow: inset 0 0 0 2px #0b3f8c">Ver os números</a>
+</div>
+</div>
+<div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 20px">
+<div style="border-top: 1px solid rgba(11,63,140,.4); padding-top: 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px">Instagram</span><strong style="font-size: 15px; white-space: nowrap; letter-spacing: -0.01em">809 mil seguidores</strong></div>
+<div style="border-top: 1px solid rgba(11,63,140,.4); padding-top: 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px">TikTok</span><strong style="font-size: 15px; white-space: nowrap; letter-spacing: -0.01em">1,5 mi seguidores</strong></div>
+<div style="border-top: 1px solid rgba(11,63,140,.4); padding-top: 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px">Localização</span><strong style="font-size: 15px; white-space: nowrap; letter-spacing: -0.01em">São Paulo</strong></div>
+</div>
+</div>
+</section>
+
+<section id="sobre" class="cw fx" style="background: #fdf6f2">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#fdf6f2" d="M0 40C240 120 420 110 640 60S1010 -10 1200 50V121H0Z"></path></svg>
+<div class="fita" aria-hidden="true"><svg viewBox="0 0 1200 1200" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"><defs><linearGradient id="ft0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ac0ff"></stop><stop offset="1" stop-color="#cce8f9"></stop></linearGradient></defs><path stroke="url(#ft0)" stroke-width="70" d="M-80 330C40 760 430 610 640 770S1010 720 1290 960"></path></svg></div>
+<div style="display: flex; flex-wrap: wrap; gap: clamp(32px, 6vw, 88px); align-items: center">
+<div style="flex: 1 1 280px; min-width: 0; max-width: 480px"><img src="img/6ccf5ee61fe8aaf2.jpg" alt="Natália Freitas de top laranja, com as mãos na cintura" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 220px 220px 36px 36px" loading="lazy" decoding="async"></div>
+<div style="flex: 2 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; align-items: center; gap: 10px"><span class="nf-tag"><b>01</b>Sobre</span></div>
+<h2 class="k-h2" style="margin: 0; color: var(--coi-purple)">Quem é a Nat?</h2>
+<div class="k-just" lang="pt-BR" style="display: flex; flex-direction: column; gap: 16px; max-width: 38em; font-size: 17px; line-height: 1.65">
+<p style="margin: 0">Capixaba que agora mora em São Paulo, Natália trocou a carreira na advocacia para viver do propósito que encontrou no universo wellness. Ao transformar a própria rotina com a musculação e os hábitos saudáveis, começou a compartilhar a vida nas redes.</p>
+<p style="margin: 0">Assim, conquistou uma comunidade de mulheres que se identificam com um estilo de vida leve, disciplinado e inspirador. Hoje são 809 mil seguidores no Instagram e 1,5 milhão no TikTok.</p>
+<p style="margin: 0">Ela também é fundadora da Natva, marca que leva esse estilo de vida para produtos que unem bem-estar e praticidade.</p>
+</div>
+<div class="cw-tag" style="display: flex; flex-wrap: wrap; gap: 10px; color: var(--coi-ink)">
+<span class="coi-tag">Wellness</span>
+<span class="coi-tag">Treino</span>
+<span class="coi-tag">Alimentação</span>
+<span class="coi-tag">Autocuidado</span>
+<span class="coi-tag">Beleza</span>
+<span class="coi-tag">Humor</span>
+
+</div>
+</div>
+</div>
+<div class="nf-fotos">
+<img src="img/34f81fb7011f99de.jpg" alt="Natália Freitas sorrindo, de top azul e short claro" loading="lazy" decoding="async">
+<img src="img/2e43c87f60e1e8f9.jpg" alt="Natália Freitas piscando ao morder uma maçã" loading="lazy" decoding="async">
+<img src="img/1e42a7ef32567f16.jpg" alt="Natália Freitas de top laranja e short azul, mexendo no cabelo" loading="lazy" decoding="async">
+<img src="img/6e409fae37490b4c.jpg" alt="Natália Freitas brincando com uma colher de pau" loading="lazy" decoding="async">
+</div>
+</section>
+
+<section id="numeros" class="cl fx" style="background: #cce8f9; color: var(--coi-purple-900); display: flex; flex-wrap: wrap; align-items: center; gap: clamp(40px, 6vw, 88px)">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#cce8f9" d="M0 96C200 110 360 20 600 22S980 100 1200 74V121H0Z"></path></svg>
+<div class="fita" aria-hidden="true"><svg viewBox="0 0 1200 1000" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"><path stroke="#e6f4fc" stroke-width="80" d="M1300 40C860 20 700 330 960 470S1260 780 900 1060"></path></svg></div>
+<div style="flex: 1.8 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><span class="nf-tag"><b>02</b>Números</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px">
+<div style="display: flex; align-items: center; gap: clamp(12px, 1.4vw, 20px)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: block; width: clamp(38px, 4.4vw, 60px); height: auto"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.2" cy="6.8" r="0.6"></circle></svg><h2 class="k-h2" style="margin: 0">Instagram</h2></div>
+<a href="https://www.instagram.com/nataliafreitas___/" target="_blank" rel="noopener" style="color: var(--coi-purple-900); font-weight: 600; padding: 12px 0">@nataliafreitas___ ↗</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<strong style="font: 600 clamp(4rem, 11vw, 9rem)/0.82 var(--font-display); letter-spacing: -0.045em">57,9 mi</strong>
+<span style="font-size: 18px; font-weight: 500; margin-top: clamp(16px, 2.6vw, 36px)">visualizações em 30 dias</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 45%), 1fr)); gap: 28px 24px">
+<div style="display: flex; flex-direction: column; gap: 6px"><strong class="k-big">809 mil</strong><span style="font-size: 14px">seguidores</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><strong class="k-big">+22,5 mil</strong><span style="font-size: 14px">novos seguidores em 30 dias</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><strong class="k-big">3,3 mi</strong><span style="font-size: 14px">visualizadores em 30 dias</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><strong class="k-big">1,4 mi</strong><span style="font-size: 14px">interações em 30 dias</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><strong class="k-big">289 mil</strong><span style="font-size: 14px">visitas ao perfil em 30 dias</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><strong class="k-big">15 mil</strong><span style="font-size: 14px">cliques no link em 7 dias</span></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; border-top: 1px solid rgba(79,87,95,.3); padding-top: 20px">
+<strong style="font-size: 16px">Visualizações por formato em 30 dias</strong>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px"><strong class="k-big">42 mi</strong><span style="font-size: 14px">Stories</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><strong class="k-big">8,9 mi</strong><span style="font-size: 14px">Reels</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><strong class="k-big">7,3 mi</strong><span style="font-size: 14px">Posts</span></div>
+</div>
+</div>
+<span class="k-sm">Insights do Instagram, 29 de novembro a 28 de dezembro de 2026. Cliques: links nos Stories nos 7 dias até 29 de dezembro.</span>
+</div>
+<div role="group" aria-roledescription="carrossel" aria-label="Prints das métricas do Instagram" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 20px">
+<div style="box-sizing: border-box; width: 100%; max-width: 332px; padding: 10px; border-radius: 54px; background: var(--coi-black)">
+<div style="aspect-ratio: 738 / 1600; border-radius: 44px; overflow: hidden; background: var(--coi-black)">
+<div class="k-track" style="display: flex; height: 100%; overflow-x:auto; scroll-snap-type:x mandatory">
+<div id="print-1" class="k-slide" style="flex: 0 0 100%; height: 100%"><img src="img/0ef0f4b0ba67f27c.png" alt="Print do Instagram: interações por tipo de conteúdo e 289 mil visitas ao perfil" style="display: block; width: 100%; height: 100%; object-fit: cover" loading="lazy" decoding="async"></div>
+<div id="print-2" class="k-slide" style="flex: 0 0 100%; height: 100%"><img src="img/894e53d794048c2c.png" alt="Print do Instagram: 92,2% mulheres, idades e países do público" style="display: block; width: 100%; height: 100%; object-fit: cover" loading="lazy" decoding="async"></div>
+<div id="print-3" class="k-slide" style="flex: 0 0 100%; height: 100%"><img src="img/6cdbe20f508694a0.png" alt="Print do Instagram: idiomas e horários de atividade dos seguidores" style="display: block; width: 100%; height: 100%; object-fit: cover" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</div>
+<div style="width: 100%; max-width: 332px; display: flex; align-items: center; justify-content: space-between; gap: 10px">
+<nav class="k-dots" aria-label="Prints do Instagram"><a class="k-dot" href="#print-1" aria-label="Print 1 de 3">1</a><a class="k-dot" href="#print-2" aria-label="Print 2 de 3">2</a><a class="k-dot" href="#print-3" aria-label="Print 3 de 3">3</a></nav>
+</div>
+</div>
+</section>
+
+<section id="tiktok" class="fx" style="background: #7ac0ff; color: #0b3f8c; display: flex; flex-direction: column; gap: clamp(36px, 5vw, 64px)">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#7ac0ff" d="M0 24C260 0 380 96 640 92S1000 20 1200 60V121H0Z"></path></svg>
+<div class="fita" aria-hidden="true"><svg viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"><path stroke="#94ccff" stroke-width="72" d="M-80 560C260 420 480 700 760 480S980 60 1300 90"></path></svg></div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: center; gap: 10px"><span class="nf-tag"><b>02</b>Números</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px">
+<h2 class="k-h2" style="margin: 0; color: #0b3f8c">TikTok</h2>
+<a href="https://www.tiktok.com/@nataliafreitas___" target="_blank" rel="noopener" style="color: #0b3f8c; font-weight: 600; padding: 12px 0">@nataliafreitas___ ↗</a>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 32px 28px">
+<div style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid rgba(11,63,140,.3); padding-top: 24px"><strong style="font: 600 clamp(2.75rem, 5vw, 4.25rem)/0.9 var(--font-display); letter-spacing: -0.04em">1,5 mi</strong><span style="font-size: 17px">seguidores</span></div>
+<div style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid rgba(11,63,140,.3); padding-top: 24px"><strong style="font: 600 clamp(2.75rem, 5vw, 4.25rem)/0.9 var(--font-display); letter-spacing: -0.04em">100 mi</strong><span style="font-size: 17px">curtidas</span></div>
+<div style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid rgba(11,63,140,.3); padding-top: 24px"><strong style="font: 600 clamp(2.75rem, 5vw, 4.25rem)/0.9 var(--font-display); letter-spacing: -0.04em">20,8 mi</strong><span style="font-size: 17px">visualizações em um único vídeo</span></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid rgba(11,63,140,.3); padding-top: 20px"><strong class="k-big">345,5 mil</strong><span style="font-size: 16px">espectadores em 7 dias, 12,9% a mais que na semana anterior</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid rgba(11,63,140,.3); padding-top: 20px"><strong class="k-big">380,7 mil</strong><span style="font-size: 16px">seguidores ativos</span></div>
+</div>
+<span class="k-sm">Seguidores, curtidas e vídeo: dados públicos do perfil em 29 de dezembro de 2026. Espectadores: análise do TikTok, 21 a 27 de dezembro. Seguidores ativos: pico de 27 de dezembro.</span>
+</section>
+
+<section id="publico" class="cw fx" style="background: #fce9de; display: flex; flex-direction: column; gap: clamp(36px, 5vw, 64px)">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#fce9de" d="M0 70C180 10 330 0 520 40S900 118 1200 34V121H0Z"></path></svg>
+<div class="fita" aria-hidden="true"><svg viewBox="0 0 1200 1100" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"><defs><linearGradient id="ft3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff882b"></stop><stop offset="1" stop-color="#ffc49a"></stop></linearGradient></defs><path stroke="url(#ft3)" stroke-width="72" d="M1300 330C960 300 850 520 1010 640S1130 920 1300 930"></path></svg></div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: center; gap: 10px"><span class="nf-tag"><b>03</b>Público</span></div>
+<h2 class="k-h2" style="margin: 0; max-width: 17em; color: var(--coi-purple)">Quem acompanha a Natália?</h2>
+<p style="margin: 0; font-size: clamp(1.25rem, 2vw, 1.625rem); font-weight: 500; line-height: 1.35">Uma comunidade feminina e jovem, em busca de uma vida mais leve e saudável.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: clamp(32px, 5vw, 72px)">
+<div style="flex: 2 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<strong style="font-size: 16px">Seguidores no Instagram</strong>
+<div role="img" aria-label="92% do público no Instagram é de mulheres" style="display: flex; height: 64px; border-radius: 999px; overflow: hidden; font: 600 20px/1 var(--font-display)"><div style="width: 8%; background: #ffc49a"></div><div style="flex: 1; background: #ff882b; color: #4f1b00; display: flex; align-items: center; padding-left: 16px; box-sizing: border-box">92% mulheres</div></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<strong style="font-size: 16px">Seguidores no TikTok</strong>
+<div role="img" aria-label="69% dos seguidores no TikTok são mulheres" style="display: flex; height: 64px; border-radius: 999px; overflow: hidden; font: 600 20px/1 var(--font-display)"><div style="width: 31%; background: #ffc49a"></div><div style="flex: 1; background: #ff882b; color: #4f1b00; display: flex; align-items: center; padding-left: 16px; box-sizing: border-box">69% mulheres</div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid var(--coi-gray-400); padding-top: 20px"><strong style="font: 600 clamp(2.75rem, 5vw, 4.25rem)/0.9 var(--font-display); letter-spacing: -0.04em; color: var(--coi-purple)">13,5%</strong><span style="font-size: 16px">têm entre 18 e 24 anos no Instagram</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid var(--coi-gray-400); padding-top: 20px"><strong style="font: 600 clamp(2.75rem, 5vw, 4.25rem)/0.9 var(--font-display); letter-spacing: -0.04em; color: var(--coi-purple)">43,3%</strong><span style="font-size: 16px">têm entre 25 e 34 anos no Instagram</span></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 36px">
+<div style="display: flex; flex-direction: column; font-size: 15px">
+<strong style="font-size: 16px; padding-bottom: 12px">Cidades no Instagram</strong>
+<div style="padding: 12px 0; border-top: 1px solid var(--coi-gray-400)">São Paulo</div>
+<div style="padding: 12px 0; border-top: 1px solid var(--coi-gray-400)">Rio de Janeiro</div>
+</div>
+<div style="display: flex; flex-direction: column; font-size: 15px">
+<strong style="font-size: 16px; padding-bottom: 12px">Cidades no TikTok</strong>
+<div style="padding: 12px 0; border-top: 1px solid var(--coi-gray-400)">São Paulo</div>
+<div style="padding: 12px 0; border-top: 1px solid var(--coi-gray-400)">Rio de Janeiro</div>
+</div>
+</div>
+<span class="k-sm" style="color: var(--coi-gray-700)">Gênero e idade: Instagram, dezembro de 2026. TikTok, 27 de dezembro de 2026. Cidades: insights de 2026.</span>
+</div>
+<div style="flex: 1 1 240px; align-self: center; min-width: 0; max-width: 420px"><img src="img/22129aaf1839cf09.jpg" alt="Natália Freitas sorrindo por cima do ombro" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 36px 36px 220px 220px" loading="lazy" decoding="async"></div>
+</div>
+</section>
+
+<section id="conteudos" class="fx nf-claro s-lar" style="--coi-ink:#4f1b00;--coi-black:#fdf6f2;--coi-purple:#7a2900;--coi-purple-900:#4f1b00;background: #ff882b; color: #4f1b00; display: flex; flex-direction: column; gap: clamp(32px, 4vw, 52px)">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#ff882b" d="M0 40C240 120 420 110 640 60S1010 -10 1200 50V121H0Z"></path></svg>
+<div class="fita" aria-hidden="true"><svg viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"><path stroke="#ff9d4f" stroke-width="72" d="M-80 300C220 120 420 380 700 210S1000 -20 1300 120"></path></svg></div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: center; gap: 10px"><span class="nf-tag"><b>04</b>Principais conteúdos</span></div>
+<h2 class="k-h2" style="margin: 0; color: #7a2900">E o que a Natália cria?</h2>
+</div>
+<div class="k-cinco">
+<a class="k-phone" href="https://www.instagram.com/p/DfSQrsxxWfU/" target="_blank" rel="noopener" style="color: #4f1b00">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black); box-shadow: none"><img src="img/9fc75f28dd9b9cb3.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f1b00; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-cat">Treino&nbsp;↗</span>
+<span class="k-big" style="color: #4f1b00">860 mil</span>
+<span class="k-sm">visualizações</span>
+<span class="k-sm"><b>55,5 mil</b> curtidas<br><b>661</b> comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DSAsJ8oEXnT/" target="_blank" rel="noopener" style="color: #4f1b00">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black); box-shadow: none"><img src="img/9ac3fc1ea2c4dc7f.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f1b00; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-cat">Autocuidado&nbsp;↗</span>
+<span class="k-big" style="color: #4f1b00">120 mil</span>
+<span class="k-sm">visualizações</span>
+<span class="k-sm"><b>2.365</b> curtidas<br><b>26</b> comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DdE8anmR3n9/" target="_blank" rel="noopener" style="color: #4f1b00">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black); box-shadow: none"><img src="img/7024e1378a294e41.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f1b00; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-cat">Opinião&nbsp;↗</span>
+<span class="k-big" style="color: #4f1b00">528 mil</span>
+<span class="k-sm">visualizações</span>
+<span class="k-sm"><b>36,3 mil</b> curtidas<br><b>980</b> comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/Db3tUU1x3Db/" target="_blank" rel="noopener" style="color: #4f1b00">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black); box-shadow: none"><img src="img/bc8bc1109d58bc6e.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f1b00; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-cat">Vida a dois&nbsp;↗</span>
+<span class="k-big" style="color: #4f1b00">570 mil</span>
+<span class="k-sm">visualizações</span>
+<span class="k-sm"><b>27,2 mil</b> curtidas<br><b>2.058</b> comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DfVm-QHRPEG/" target="_blank" rel="noopener" style="color: #4f1b00">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black); box-shadow: none"><img src="img/be2c70545cc0d8fc.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f1b00; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-cat">Receita&nbsp;↗</span>
+<span class="k-big" style="color: #4f1b00">1,4 mi</span>
+<span class="k-sm">visualizações</span>
+<span class="k-sm"><b>88,8 mil</b> curtidas<br><b>1.007</b> comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DdzBUIgRqAQ/" target="_blank" rel="noopener" style="color: #4f1b00">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black); box-shadow: none"><img src="img/c275f3e1533bd457.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f1b00; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-cat">Bastidores&nbsp;↗</span>
+<span class="k-big" style="color: #4f1b00">123 mil</span>
+<span class="k-sm">visualizações</span>
+<span class="k-sm"><b>3.411</b> curtidas<br><b>64</b> comentários</span></a>
+</div>
+<span class="k-sm">Métricas públicas dos vídeos no Instagram.</span>
+</section>
+
+<section id="mais-vistos" class="cl fx fx-baixo" style="background: #cce8f9; color: var(--coi-ink); display: flex; flex-direction: column; gap: clamp(32px, 4vw, 52px)">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#cce8f9" d="M0 96C200 110 360 20 600 22S980 100 1200 74V121H0Z"></path></svg>
+<div class="fita" aria-hidden="true"><svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"><path stroke="#e6f4fc" stroke-width="72" d="M1300 150C1000 90 880 370 1070 430S1230 470 1300 580"></path></svg></div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: center; gap: 10px"><span class="nf-tag"><b>04</b>Crescimento</span></div>
+<h2 class="k-h2" style="margin: 0; color: var(--coi-purple)">Perfil em crescimento</h2>
+<p style="margin: 0; max-width: 34em; font-size: clamp(1.0625rem, 1.5vw, 1.25rem); line-height: 1.55">Em 90 dias, a Natália ganhou 131 mil seguidores, e mais gente passou a ver o que ela publica.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 40px clamp(20px, 3vw, 44px)">
+<div style="display: flex; flex-direction: column">
+<span class="k-lab">Seguidores</span>
+<strong style="font: 600 clamp(2.75rem, 5vw, 4.25rem)/0.95 var(--font-display); letter-spacing: -0.04em; color: var(--coi-purple); margin-top: 12px">+19,4%</strong>
+<span style="font-size: 16px; margin: 8px 0 20px">em 90 dias</span>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid rgba(79,87,95,.18); font-size: 15px"><span>Setembro</span><strong style="white-space: nowrap">676,7 mil</strong></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid rgba(79,87,95,.18); font-size: 15px"><span>Dezembro</span><strong style="white-space: nowrap">808,1 mil</strong></div>
+</div>
+<div style="display: flex; flex-direction: column">
+<span class="k-lab">Visualizadores</span>
+<strong style="font: 600 clamp(2.75rem, 5vw, 4.25rem)/0.95 var(--font-display); letter-spacing: -0.04em; color: var(--coi-purple); margin-top: 12px">+25,6%</strong>
+<span style="font-size: 16px; margin: 8px 0 20px">em 90 dias</span>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid rgba(79,87,95,.18); font-size: 15px"><span>Setembro</span><strong style="white-space: nowrap">7,1 mi</strong></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid rgba(79,87,95,.18); font-size: 15px"><span>Dezembro</span><strong style="white-space: nowrap">8,9 mi</strong></div>
+</div>
+<div style="display: flex; flex-direction: column">
+<span class="k-lab">Visualizações</span>
+<strong style="font: 600 clamp(2.75rem, 5vw, 4.25rem)/0.95 var(--font-display); letter-spacing: -0.04em; color: var(--coi-purple); margin-top: 12px">+65,6%</strong>
+<span style="font-size: 16px; margin: 8px 0 20px">em 90 dias</span>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid rgba(79,87,95,.18); font-size: 15px"><span>Setembro</span><strong style="white-space: nowrap">94,4 mi</strong></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid rgba(79,87,95,.18); font-size: 15px"><span>Dezembro</span><strong style="white-space: nowrap">156,3 mi</strong></div>
+</div>
+</div>
+<span class="k-sm">Insights do Instagram. Visualizadores e visualizações somam os 90 dias encerrados em cada mês. Último período: 30 de setembro a 28 de dezembro de 2026. Seguidores: 22 de setembro a 20 de dezembro.</span>
+</section>
+
+<section id="natva" aria-label="Natva, marca da Natália" style="--font-display: 'Natva Titulos','Jost Titulos','Century Gothic',Arial,sans-serif; scroll-margin-top: 72px; background: linear-gradient(#cce8f9 40%, #fdf6f2 40%)">
+<div class="n-dona"><h2 style="margin: 0"><img src="img/6dbb39e1aed169e7.jpg" alt="A dona da Natva: Natália Freitas pisca enquanto bebe uma lata do Energy Drink" loading="lazy" decoding="async"></h2><svg class="nv-onda" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#fffaf0" d="M0 70C180 10 330 0 520 40S900 118 1200 34V121H0Z"></path></svg>
+<div class="n-tag"><span class="k-num" style="background: #f26522; color: #fff; font-size: 19px">05</span><span class="k-lab" style="color: #2d2b2b">Marca própria</span></div></div>
+<div class="nv-corpo">
+<svg class="nv-laco" aria-hidden="true" viewBox="0 0 1200 1950" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"><defs><linearGradient id="nvg" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd140"></stop><stop offset=".5" stop-color="#faa81a"></stop><stop offset="1" stop-color="#f58a8f"></stop></linearGradient></defs><path stroke="url(#nvg)" stroke-width="62" d="M1290 130C1090 50 1130 330 980 480S700 690 460 705 50 830 160 1100 420 1410 700 1375 1170 1400 1290 1640"></path></svg>
+<div class="nv-a">
+<div class="nv-txt">
+<p class="nv-lead">A Natva é a marca de suplementos criada por Natália e seu sócio, Kaio Rodrigues, com foco em bem-estar, rotina saudável e escolhas conscientes.</p>
+<p>Atualmente, a Natva conta com três produtos no portfólio.</p>
+<p>Além da força de branding e da comunidade altamente engajada, a Natva também investe em influência digital e trabalha atualmente com 10 criadoras de conteúdo dos nichos fitness, wellness e performance.</p>
+<a class="k-btn" href="https://www.instagram.com/natva.br/" target="_blank" rel="noopener" style="background: #f26522; color: #fff; font-size: 19px">@natva.br&nbsp;↗</a>
+</div>
+<div class="nv-pop" style="--bola: linear-gradient(160deg, #ffd140, #f7852c)"><img src="img/87f98e6e05b03526.webp" alt="Natália Freitas de olhos fechados com dois potes do Suco Prebiótico da Natva" loading="lazy" decoding="async"></div>
+</div>
+<div class="nv-b">
+<div class="nv-pop nv-pop2" style="--bola: linear-gradient(200deg, #ffc2d1, #f58a8f)"><img src="img/d763a94e790737fa.webp" alt="Natália Freitas abraçada a três potes do Drink Termogênico da Natva" loading="lazy" decoding="async"></div>
+<div class="nv-txt">
+<h3>Uma comunidade que chegou antes do produto</h3>
+<div class="nv-nums">
+<div><strong>+60 mil</strong>seguidores no Instagram antes do primeiro lançamento</div>
+<div><strong>3 horas</strong>para esgotar o primeiro lançamento, o Drink Termogênico</div>
+<div><strong>82,7 mil</strong>seguidores no Instagram da marca hoje</div>
+</div>
+</div>
+</div>
+<div class="nv-fotos">
+<img src="img/3522a885af3e979d.jpg" alt="Natália Freitas com os braços cheios de latas do Energy Drink" loading="lazy" decoding="async">
+<img src="img/8306fe33de581090.jpg" alt="Natália Freitas segurando um pote da Natva" loading="lazy" decoding="async">
+<img src="img/71a41116f8dc5562.jpg" alt="Natália Freitas sorrindo com duas latas do Energy Drink da Natva" loading="lazy" decoding="async">
+<img src="img/4a387e7d56d2a54e.jpg" alt="Natália Freitas preparando o Suco Prebiótico" loading="lazy" decoding="async">
+<img src="img/0d8249a0e99ca145.jpg" alt="Natália Freitas rindo com uma lata do Energy Drink" loading="lazy" decoding="async">
+</div>
+<svg class="nv-onda" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#f26522" d="M0 40C240 120 420 110 640 60S1010 -10 1200 50V121H0Z"></path></svg>
+</div>
+<div class="nv-prod">
+<article><div class="nv-vit"><img src="img/0af6a6b6d50835fc.png" alt="Lata do Energy Drink manga com maracujá" style="transform: rotate(-8deg)" loading="lazy" decoding="async"><img src="img/62fed502953d94d5.png" alt="Lata do Energy Drink amora com melancia" style="transform: rotate(7deg)" loading="lazy" decoding="async"></div><h3>Energy Drink</h3><strong>Zero açúcar, 355 ml</strong><span>Manga com maracujá e amora com melancia.</span></article>
+<article><div class="nv-vit nv-tres"><img src="img/41469dfc5e648b89.webp" alt="Pote do Drink Termogênico pink lemonade" loading="lazy" decoding="async"><img src="img/952fbd67a0328392.webp" alt="Pote do Drink Termogênico piña colada" loading="lazy" decoding="async"><img src="img/a6f099bbd5417a71.webp" alt="Pote do Drink Termogênico sex on the beach" loading="lazy" decoding="async"></div><h3>Drink Termogênico</h3><strong>Energia e fonte de fibras, 300 g</strong><span>Piña colada, pink lemonade e sex on the beach.</span></article>
+<article><div class="nv-vit"><img src="img/a76e4ab9114b320b.png" alt="Lata do Suco Prebiótico lichia e framboesa" style="transform: rotate(-7deg)" loading="lazy" decoding="async"><img src="img/54023417681e2f8f.png" alt="Lata do Suco Prebiótico laranja e morango" style="transform: rotate(8deg)" loading="lazy" decoding="async"></div><h3>Suco Prebiótico</h3><strong>Rico em fibras, 175 g</strong><span>Lichia com framboesa e laranja com morango.</span></article>
+</div>
+</section>
+
+<section id="publicidades" style="scroll-margin-top: 64px">
+<div class="cw fx" style="display: flex; flex-direction: column; gap: 20px; padding-bottom: clamp(90px, 11vw, 150px)">
+<div style="display: flex; align-items: center; gap: 10px"><span class="nf-tag"><b>06</b>Publicidades</span></div>
+<h2 class="k-h2 t-azul" style="margin: 0; color: var(--coi-purple)">Contratos que viraram relacionamento</h2>
+<p style="margin: 0; text-wrap: balance; max-width: 40em; font-size: clamp(1.0625rem, 1.4vw, 1.2rem); line-height: 1.55; color: var(--coi-gray-700)">Marcas que ficaram além de um post, com entregas humanizadas e com relacionamento.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--coi-gray-700)">Toque nas telas para abrir cada conteúdo.</p>
+</div>
+<div class="cl fx k-grupo" style="background: #cce8f9">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#cce8f9" d="M0 24C260 0 380 96 640 92S1000 20 1200 60V121H0Z"></path></svg>
+<div class="fita" aria-hidden="true"><svg viewBox="0 0 1200 1500" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"><path stroke="#dff1fb" stroke-width="76" d="M-80 420C300 300 330 700 700 640S1000 1000 1300 900"></path></svg></div>
+<article class="k-band k-n4" aria-label="Stanley" style="color: #4f575f">
+<div class="k-info">
+<h3 style="margin: 0; font: 600 clamp(1.5rem,2.3vw,2rem)/1 var(--font-display); letter-spacing: -.025em">Stanley</h3>
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 10px; background: #fdf6f2; color: #1b5c98; font: 600 12px/1.3 var(--font-body); white-space: nowrap">Campanha de lançamento</span>
+<p style="margin: 0; max-width: 26em; font-size: 16px; line-height: 1.5">Conteúdos de treino e hidratação, para promover o lançamento da marca: a garrafa Aerolight Fast Flow.</p>
+<div style="display: flex; flex-direction: column"><div style="display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(79,87,95,.18)"><strong class="k-mid" style="color: var(--coi-purple); white-space: nowrap">3,4 mi</strong><span class="k-sm">visualizações no total</span></div>
+</div>
+</div>
+<div class="k-row">
+<a class="k-phone" href="https://www.instagram.com/p/C4az2OtulCO/" target="_blank" rel="noopener" style="color: var(--coi-ink)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/2cec5d11604b1037.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f575f; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Dicas de hidratação&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">142 mil</span>
+<span class="k-sm">curtidas<br>474 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/C2TGVyPOdwe/" target="_blank" rel="noopener" style="color: var(--coi-ink)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/8e1cba76dce3cd80.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f575f; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Treino na Ironberg&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">13 mil</span>
+<span class="k-sm">curtidas<br>538 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/C3tPyLDuSmD/" target="_blank" rel="noopener" style="color: var(--coi-ink)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/8db22b8a4f5ba673.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f575f; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Rotina pós-Carnaval&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">12 mil</span>
+<span class="k-sm">curtidas<br>84 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/C3D-P9-OIDZ/" target="_blank" rel="noopener" style="color: var(--coi-ink)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/5086f7f696b1a8b8.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f575f; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Treino de posterior&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">4,9 mil</span>
+<span class="k-sm">curtidas<br>63 comentários</span></a>
+</div>
+</article>
+<article class="k-band k-n2 k-inv" aria-label="Eucerin" style="color: #4f575f">
+<div class="k-info">
+<h3 style="margin: 0; font: 600 clamp(1.5rem,2.3vw,2rem)/1 var(--font-display); letter-spacing: -.025em">Eucerin</h3>
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 10px; background: #fdf6f2; color: #1b5c98; font: 600 12px/1.3 var(--font-body); white-space: nowrap">Campanha Dermo Pure</span>
+<p style="margin: 0; max-width: 26em; font-size: 16px; line-height: 1.5">Cuidados com a pele depois do treino e combate à acne, com a linha Dermo Pure.</p>
+<div style="display: flex; flex-direction: column"><div style="display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(79,87,95,.28)"><strong class="k-mid" style="color: var(--coi-purple); white-space: nowrap">5,5 mi</strong><span class="k-sm">visualizações no total</span></div>
+
+</div>
+</div>
+<div class="k-row">
+<a class="k-phone" href="https://www.instagram.com/reel/DI1X32AMu09/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/a914473e3f55376b.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f575f; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Banho pós-treino&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">25,5 mil</span>
+<span class="k-sm">curtidas<br>73 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/reel/DIKDsyexoxX/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/ba1db5d5e4262d7a.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f575f; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Cuidado com a acne&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">23 mil</span>
+<span class="k-sm">curtidas<br>192 comentários</span></a>
+</div>
+</article>
+<article class="k-band k-n2" aria-label="Colgate" style="color: #4f575f">
+<div class="k-info">
+<h3 style="margin: 0; font: 600 clamp(1.5rem,2.3vw,2rem)/1 var(--font-display); letter-spacing: -.025em">Colgate</h3>
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 10px; background: #fdf6f2; color: #1b5c98; font: 600 12px/1.3 var(--font-body); white-space: nowrap">Campanha #SorrisoQueCuida</span>
+<p style="margin: 0; max-width: 26em; font-size: 16px; line-height: 1.5">Projeto de saúde bucal para crianças e cuidado com o sorriso na rotina.</p>
+<div style="display: flex; flex-direction: column"><div style="display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(79,87,95,.28)"><strong class="k-mid" style="color: var(--coi-purple); white-space: nowrap">312 mil</strong><span class="k-sm">visualizações no total</span></div>
+
+</div>
+</div>
+<div class="k-row">
+<a class="k-phone" href="https://www.instagram.com/reel/DSXaA5jkQpG/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/6b98e258c25088ca.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f575f; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Cuidado com o sorriso&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">2,9 mil</span>
+<span class="k-sm">curtidas<br>25 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/reel/DPelHSLiQ19/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/b31a14653ef19d92.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f575f; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Sorriso saudável&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">4 mil</span>
+<span class="k-sm">curtidas<br>72 comentários</span></a>
+</div>
+</article>
+</div>
+<div class="cw fx k-grupo" style="background: #fce9de">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#fce9de" d="M0 70C180 10 330 0 520 40S900 118 1200 34V121H0Z"></path></svg>
+<div class="fita" aria-hidden="true"><svg viewBox="0 0 1200 1500" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"><path stroke="#ffdcc8" stroke-width="76" d="M1300 300C900 260 940 660 560 640S180 1020 -80 1000"></path></svg></div>
+<article class="k-band k-n3 k-inv" aria-label="Vizzela" style="color: #5a5350">
+<div class="k-info">
+<h3 style="margin: 0; font: 600 clamp(1.5rem,2.3vw,2rem)/1 var(--font-display); letter-spacing: -.025em">Vizzela</h3>
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 10px; background: #ff882b; color: #4f1b00; font: 600 12px/1.3 var(--font-body); white-space: nowrap">Queridinha do perfil</span>
+<p style="margin: 0; max-width: 26em; font-size: 16px; line-height: 1.5">Maquiagem que resiste ao treino, com o Primer Grip Fix e a máscara Big No Panda, e presença no Glam Lounge da marca no Carnaval.</p>
+<div style="display: flex; flex-direction: column"><div style="display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(90,83,80,.28)"><strong class="k-mid" style="color: var(--coi-purple); white-space: nowrap">963 mil</strong><span class="k-sm">visualizações no total</span></div>
+</div>
+</div>
+<div class="k-row">
+<a class="k-phone" href="https://www.instagram.com/p/DG9crWdM6mp/?img_index=4" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/1e81d5dde0f1bfc7.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Carnaval 2025&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">24 mil</span>
+<span class="k-sm">curtidas<br>178 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/reel/DNtc2EOYmk_/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/6b52f4ac340600eb.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Teste 1 hora de escada&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">22 mil</span>
+<span class="k-sm">curtidas<br>248 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/reel/DFne8TJxGbA/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/edf0f5589d8a5885.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Primer Grip Fix&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">11 mil</span>
+<span class="k-sm">curtidas<br>167 comentários</span></a>
+</div>
+</article>
+<article class="k-band k-n3" aria-label="Verde Campo" style="color: #5a5350">
+<div class="k-info">
+<h3 style="margin: 0; font: 600 clamp(1.5rem,2.3vw,2rem)/1 var(--font-display); letter-spacing: -.025em">Verde Campo</h3>
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 10px; background: #ff882b; color: #4f1b00; font: 600 12px/1.3 var(--font-body); white-space: nowrap">Linha com whey</span>
+<p style="margin: 0; max-width: 26em; font-size: 16px; line-height: 1.5">Produtos da marca na dieta, na rotina e em eventos fitness, como o Arnold.</p>
+<div style="display: flex; flex-direction: column"><div style="display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(90,83,80,.28)"><strong class="k-mid" style="color: #5a5350; white-space: nowrap">1,9 mi</strong><span class="k-sm">visualizações no total</span></div>
+</div>
+</div>
+<div class="k-row">
+<a class="k-phone" href="https://www.instagram.com/p/DJaB27nxc4x/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/97f7cb309acd9154.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Proteína no dia a dia&nbsp;↗</span>
+<span class="k-mid" style="color: #5a5350">45 mil</span>
+<span class="k-sm">curtidas<br>182 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DIG-ZMpR-6s/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/566af6c8b06bb9b4.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Presença no Arnold&nbsp;↗</span>
+<span class="k-mid" style="color: #5a5350">18 mil</span>
+<span class="k-sm">curtidas<br>100 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DM5O0QJsmTQ/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/189b7ba8502c0bca.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Dieta organizada&nbsp;↗</span>
+<span class="k-mid" style="color: #5a5350">11 mil</span>
+<span class="k-sm">curtidas<br>119 comentários</span></a>
+</div>
+</article>
+<article class="k-band k-n2 k-inv" aria-label="Copacol" style="color: #5a5350">
+<div class="k-info">
+<h3 style="margin: 0; font: 600 clamp(1.5rem,2.3vw,2rem)/1 var(--font-display); letter-spacing: -.025em">Copacol</h3>
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 10px; background: #ff882b; color: #4f1b00; font: 600 12px/1.3 var(--font-body); white-space: nowrap">Receitas para rotina</span>
+<p style="margin: 0; max-width: 26em; font-size: 16px; line-height: 1.5">Receitas e almoços em casa, com os produtos da marca na mesa.</p>
+<div style="display: flex; flex-direction: column"><div style="display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(90,83,80,.3)"><strong class="k-mid" style="color: var(--coi-purple); white-space: nowrap">1,4 mi</strong><span class="k-sm">visualizações no total</span></div>
+</div>
+</div>
+<div class="k-row">
+<a class="k-phone" href="https://www.instagram.com/p/DIgp9HeuRHA/" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/d3f336bbec037a58.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Almoço na casa nova&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">42 mil</span>
+<span class="k-sm">curtidas<br>703 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DdCEdW_x44m/" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/766cb624dc9363a4.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Receita com peixe&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">19 mil</span>
+<span class="k-sm">curtidas<br>129 comentários</span></a>
+</div>
+</article>
+</div>
+<div class="fx k-grupo k-azul" style="background: #7ac0ff">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#7ac0ff" d="M0 40C240 120 420 110 640 60S1010 -10 1200 50V121H0Z"></path></svg>
+<div class="fita" aria-hidden="true"><svg viewBox="0 0 1200 1500" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"><path stroke="#91cbff" stroke-width="76" d="M-80 380C260 300 420 720 760 620S1040 1080 1300 1000"></path></svg></div>
+<article class="k-band k-n3" aria-label="Hidratei" style="color: #0b3f8c">
+<div class="k-info">
+<h3 style="margin: 0; font: 600 clamp(1.5rem,2.3vw,2rem)/1 var(--font-display); letter-spacing: -.025em">Hidratei</h3>
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 10px; background: #0b3f8c; color: #fff; font: 600 12px/1.3 var(--font-body); white-space: nowrap">Cuidados capilares</span>
+<p style="margin: 0; max-width: 26em; font-size: 16px; line-height: 1.5">Cuidado com o cabelo na rotina de treino, com a linha tradicional e antifrizz.</p>
+<div style="display: flex; flex-direction: column"><div style="display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(11,63,140,.28)"><strong class="k-mid" style="color: var(--coi-purple); white-space: nowrap">4,6 mi</strong><span class="k-sm">visualizações no total</span></div>
+
+</div>
+</div>
+<div class="k-row">
+<a class="k-phone" href="https://www.instagram.com/reel/DGgdyV6RNCI/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/dcdb685e2ec02075.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #0b3f8c; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">SOS cabelo&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">12,1 mil</span>
+<span class="k-sm">curtidas<br>127 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/reel/DJ4WEWSRM5k/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/20471c9f0e26dfc3.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #0b3f8c; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Penteado para treinar&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">6,2 mil</span>
+<span class="k-sm">curtidas<br>66 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/reel/DHZTlpbRfzo/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/fa565981b09cf9b1.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #0b3f8c; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Cabelo pós-treino&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">12,8 mil</span>
+<span class="k-sm">curtidas<br>156 comentários</span></a>
+</div>
+</article>
+<article class="k-band k-n3 k-inv" aria-label="Dr. Peanut" style="color: #0b3f8c">
+<div class="k-info">
+<h3 style="margin: 0; font: 600 clamp(1.5rem,2.3vw,2rem)/1 var(--font-display); letter-spacing: -.025em">Dr. Peanut</h3>
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 10px; background: #0b3f8c; color: #fff; font: 600 12px/1.3 var(--font-body); white-space: nowrap">Parceria recorrente</span>
+<p style="margin: 0; max-width: 26em; font-size: 16px; line-height: 1.5">Do Arnold ao Mr. Olympia Brasil: presença em grandes eventos fitness e conteúdos de rotina.</p>
+<div style="display: flex; flex-direction: column"><div style="display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(11,63,140,.18)"><strong class="k-mid" style="color: var(--coi-purple); white-space: nowrap">360 mil</strong><span class="k-sm">visualizações no total</span></div>
+</div>
+</div>
+<div class="k-row">
+<a class="k-phone" href="https://www.instagram.com/p/DIFpIG4sxgs/" target="_blank" rel="noopener" style="color: var(--coi-ink)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/bf9cf7afd287dde5.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #0b3f8c; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Presença no Arnold&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">36 mil</span>
+<span class="k-sm">curtidas<br>217 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DBVEK3JuXtw/" target="_blank" rel="noopener" style="color: var(--coi-ink)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/99dd809502d05e37.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #0b3f8c; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Mr. Olympia Brasil&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">32 mil</span>
+<span class="k-sm">curtidas<br>339 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DGGhcN1xQnb/" target="_blank" rel="noopener" style="color: var(--coi-ink)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/d652f44db9e391b3.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #0b3f8c; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Vlog de sábado&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">14 mil</span>
+<span class="k-sm">curtidas<br>103 comentários</span></a>
+</div>
+</article>
+<article class="k-band k-n3" aria-label="Gocase" style="color: #0b3f8c">
+<div class="k-info">
+<h3 style="margin: 0; font: 600 clamp(1.5rem,2.3vw,2rem)/1 var(--font-display); letter-spacing: -.025em">Gocase</h3>
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 10px; background: #0b3f8c; color: #fff; font: 600 12px/1.3 var(--font-body); white-space: nowrap">Parceria de longa data</span>
+<p style="margin: 0; max-width: 26em; font-size: 16px; line-height: 1.5">Entregas em Reels, TikTok e Stories, destacando bolsas, malas e garrafas da marca.</p>
+<div style="display: flex; flex-direction: column"><div style="display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(11,63,140,.28)"><strong class="k-mid" style="color: var(--coi-purple); white-space: nowrap">1,4 mi</strong><span class="k-sm">visualizações no total</span></div>
+
+</div>
+</div>
+<div class="k-row">
+<a class="k-phone" href="https://www.instagram.com/p/DJR_qkDRxkD/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/3b40e41338950cac.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #0b3f8c; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Surpresa para a mãe&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">19 mil</span>
+<span class="k-sm">curtidas<br>137 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DFVhWxoRAhH/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/8cdf8890d7fbbb50.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #0b3f8c; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Dia de passeio&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">18 mil</span>
+<span class="k-sm">curtidas<br>93 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DIUVHiXRprv/" target="_blank" rel="noopener" style="color: var(--coi-purple-900)">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/0188aa1d083ee976.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #0b3f8c; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Dia de aeroporto&nbsp;↗</span>
+<span class="k-mid" style="color: var(--coi-purple)">19 mil</span>
+<span class="k-sm">curtidas<br>137 comentários</span></a>
+</div>
+</article>
+<p class="k-sm" style="margin: 0; color: #0b3f8c">Visualizações, curtidas e comentários públicos do Instagram em 29 de dezembro de 2026. Os totais de visualização somam os vídeos mostrados; posts de fotos não têm esse dado público.</p>
+</div>
+<div class="cw fx" style="background: #fdf6f2; color: #5a5350; display: flex; flex-direction: column; gap: clamp(28px, 3.4vw, 44px)">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#fdf6f2" d="M0 96C200 110 360 20 600 22S980 100 1200 74V121H0Z"></path></svg>
+
+<h3 style="margin: 0; font: 600 clamp(1.7rem,3vw,2.6rem)/1.1 var(--font-display); letter-spacing: -.025em">Mais marcas que também apareceram no perfil</h3>
+<div class="k-cinco k-casos">
+<a class="k-phone" href="https://www.tiktok.com/@nataliafreitas___/video/7459470739448630534" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/bbd8b9d83bf9dc23.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span style="font: 600 17px/1.2 var(--font-display); margin-top: 6px">Smart Fit&nbsp;↗</span>
+<span class="k-sm" style="min-height: 3em">Quem é Smart sabe</span>
+<span class="k-mid" style="color: #5a5350">20,8 mi</span>
+<span class="k-sm">visualizações<br>TikTok</span></a>
+<a class="k-phone" href="https://www.tiktok.com/@nataliafreitas___/video/7462081257510292741" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/948245926aad2635.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span style="font: 600 17px/1.2 var(--font-display); margin-top: 6px">Nivea&nbsp;↗</span>
+<span class="k-sm" style="min-height: 3em">Um dia de descanso comigo</span>
+<span class="k-mid" style="color: #5a5350">14,3 mi</span>
+<span class="k-sm">visualizações<br>TikTok</span></a>
+<a class="k-phone" href="https://www.tiktok.com/@nataliafreitas___" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/59115313272a4390.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span style="font: 600 17px/1.2 var(--font-display); margin-top: 6px">Growth&nbsp;↗</span>
+<span class="k-sm" style="min-height: 3em">Cappuccino proteico</span>
+<span class="k-mid" style="color: #5a5350">975 mil</span>
+<span class="k-sm">visualizações<br>TikTok</span></a>
+<a class="k-phone" href="https://www.tiktok.com/@nataliafreitas___" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/35439e34a6439f24.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span style="font: 600 17px/1.2 var(--font-display); margin-top: 6px">Gatorade&nbsp;↗</span>
+<span class="k-sm" style="min-height: 3em">#SuaQueDá</span>
+<span class="k-mid" style="color: #5a5350">870 mil</span>
+<span class="k-sm">visualizações<br>TikTok</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DfSw7PXRXXY/" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/e4c5d91fe99c4795.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span style="font: 600 17px/1.2 var(--font-display); margin-top: 6px">Sólides&nbsp;↗</span>
+<span class="k-sm" style="min-height: 3em">Vida de quem empreende</span>
+<span class="k-mid" style="color: #5a5350">298 mil</span>
+<span class="k-sm">visualizações<br>Instagram</span></a>
+<a class="k-phone" href="https://www.instagram.com/reel/DM-j57_RXst/" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/efe83d0dfb381cc8.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span style="font: 600 17px/1.2 var(--font-display); margin-top: 6px">Assaí&nbsp;↗</span>
+<span class="k-sm" style="min-height: 3em">Organizando a rotina</span>
+<span class="k-mid" style="color: #5a5350">296 mil</span>
+<span class="k-sm">visualizações<br>Instagram</span></a>
+<a class="k-phone" href="https://www.instagram.com/reel/DCWxhYPxTjk/" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/78bcffd6535461f9.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span style="font: 600 17px/1.2 var(--font-display); margin-top: 6px">Emma&nbsp;↗</span>
+<span class="k-sm" style="min-height: 3em">Diário da reforma</span>
+<span class="k-mid" style="color: #5a5350">268 mil</span>
+<span class="k-sm">visualizações<br>Instagram</span></a>
+<a class="k-phone" href="https://www.instagram.com/reel/DWEYtfpkWTw/" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/5837cd1a67e242ad.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span style="font: 600 17px/1.2 var(--font-display); margin-top: 6px">Borelli&nbsp;↗</span>
+<span class="k-sm" style="min-height: 3em">Campanha sazonal</span>
+<span class="k-mid" style="color: #5a5350">263 mil</span>
+<span class="k-sm">visualizações<br>Instagram</span></a>
+<a class="k-phone" href="https://www.instagram.com/reel/DOrJ_tgkWRr/" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/ae64a907c08447bb.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span style="font: 600 17px/1.2 var(--font-display); margin-top: 6px">Jasmine&nbsp;↗</span>
+<span class="k-sm" style="min-height: 3em">Receita de wrap</span>
+<span class="k-mid" style="color: #5a5350">226 mil</span>
+<span class="k-sm">visualizações<br>Instagram</span></a>
+<a class="k-phone" href="https://www.instagram.com/reel/DOv6hRMkaaY/" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/d12105e583c83365.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span style="font: 600 17px/1.2 var(--font-display); margin-top: 6px">iFood&nbsp;↗</span>
+<span class="k-sm" style="min-height: 3em">Compras de mercado</span>
+<span class="k-mid" style="color: #5a5350">176 mil</span>
+<span class="k-sm">visualizações<br>Instagram</span></a>
+<a class="k-phone" href="https://www.tiktok.com/@nataliafreitas___/video/7546710833728851206" target="_blank" rel="noopener" style="color: #5a5350">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/3c6c5db24172635e.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #5a5350; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span style="font: 600 17px/1.2 var(--font-display); margin-top: 6px">Pantene&nbsp;↗</span>
+<span class="k-sm" style="min-height: 3em">Protagonista Pantene</span>
+<span class="k-mid" style="color: #5a5350">68 mil</span>
+<span class="k-sm">visualizações<br>TikTok</span></a>
+</div>
+<span class="k-sm">Visualizações dos insights de cada publicação. Smart Fit, Nivea, Sólides, Jasmine, iFood e Pantene: dado público em 29 de dezembro de 2026.</span>
+</div>
+<div class="cb fx" id="amis" style="background: #fdf6f2; display: flex; flex-direction: column; gap: clamp(28px, 3.4vw, 44px)">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#fdf6f2" d="M0 24C260 0 380 96 640 92S1000 20 1200 60V121H0Z"></path></svg>
+<div class="fita" aria-hidden="true"><svg viewBox="0 0 1200 1400" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"><path stroke="#e6f4fc" stroke-width="72" d="M1300 300C860 260 760 560 960 700S1160 940 1300 900"></path></svg></div>
+<div class="ab-t">
+<div>
+<h2 class="k-h2">Parceria que foi além da publi</h2>
+<p class="ab-b">Mais de 3 anos de parceria exclusiva que se transformaram em duas coleções de sucesso.</p>
+<p class="ab-p">A conexão entre Natália e Amis sempre foi além de uma relação comercial. A marca fazia parte do dia a dia da influenciadora, que usava exclusivamente suas peças. A identificação genuína entre as duas deu origem a um projeto ainda maior: a criação de coleções próprias, com peças pensadas e desenhadas pela própria Natália. O resultado foram duas coleções cocriadas, ambas com estoque esgotado já no primeiro dia de lançamento.</p>
+</div>
+<div class="ab-f"><img src="img/d4b9d75f5d3e1e22.webp" alt="Natália com top laranja e short azul da coleção Endorphin" loading="lazy" decoding="async"></div>
+</div>
+<div class="am-c">
+<div class="ab-c">
+<div><span class="am-p">Primeira coleção</span>
+<h3>Endorphin</h3></div>
+<p>A Natália contou com os parceiros dela no lançamento: os primeiros pedidos chegaram com mimos das marcas junto com as peças.</p>
+<div class="am-ds">
+<div class="am-d"><strong>+1.000</strong><span>itens vendidos no mês</span></div>
+<div class="am-d"><strong>313 mil</strong><span>visualizações nos vídeos</span></div>
+</div>
+</div>
+<div class="k-row">
+<a class="k-phone" href="https://www.instagram.com/p/C8Sa0Ojuj34/" target="_blank" rel="noopener" style="color: #565c63">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/9d82651bc1732a07.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #565c63; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Colaboração de parceiros&nbsp;↗</span>
+<span class="k-mid" style="color: #565c63">5,4 mil</span>
+<span class="k-sm">curtidas<br>183 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/C8UdetoOqL0/" target="_blank" rel="noopener" style="color: #565c63">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/bbbaac8c95f1936d.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"></span>
+<span class="k-tit">Apresentação da coleção&nbsp;↗</span>
+<span class="k-mid" style="color: #565c63">11 mil</span>
+<span class="k-sm">curtidas<br>320 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/C8UxZ7TuHzN/" target="_blank" rel="noopener" style="color: #565c63">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/fbf683dd33e05eec.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #565c63; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Live de lançamento&nbsp;↗</span>
+<span class="k-mid" style="color: #565c63">3,9 mil</span>
+<span class="k-sm">curtidas<br>69 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/C8VTORWu4JG/" target="_blank" rel="noopener" style="color: #565c63">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/6f318f887c000bbd.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"></span>
+<span class="k-tit">O dia do lançamento&nbsp;↗</span>
+<span class="k-mid" style="color: #565c63">7,2 mil</span>
+<span class="k-sm">curtidas<br>156 comentários</span></a>
+</div>
+</div>
+</div>
+<div class="fx s-lar" style="--coi-ink:#4f1b00;--coi-black:#fdf6f2;--coi-purple:#7a2900;--coi-purple-900:#4f1b00;background: #ff882b; color: #4f1b00; display: flex; flex-direction: column; gap: clamp(28px, 3.4vw, 44px)">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#ff882b" d="M0 70C180 10 330 0 520 40S900 118 1200 34V121H0Z"></path></svg>
+<div class="fita" aria-hidden="true"><svg viewBox="0 0 1200 1100" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round"><path stroke="#ff9d4f" stroke-width="72" d="M-80 200C200 480 420 240 660 400S1000 620 1300 380"></path></svg></div>
+<div class="am-c">
+<div class="am-h am-n">
+<div class="am-g"><img src="img/7e9991dd83714808.jpg" alt="Natália ri enquanto se alonga com o macaquinho azul da coleção Not So Sweet" loading="lazy" decoding="async"></div>
+<div class="am-t">
+<span class="am-p">Segunda coleção</span>
+<h3>Not So Sweet</h3>
+<p>Modelos, cores e recortes novos. A meta dobrou em relação à primeira coleção e foi batida no lançamento.</p>
+<div class="am-ds">
+<div class="am-d"><strong>+500</strong><span>pedidos na primeira hora</span></div>
+<div class="am-d"><strong>200</strong><span>pedidos com mimos dos parceiros</span></div>
+<div class="am-d"><strong>1,7 mi</strong><span>visualizações nos vídeos</span></div>
+</div>
+</div>
+</div>
+<div class="k-cinco">
+<a class="k-phone" href="https://www.instagram.com/p/DEiCKepR-WZ/" target="_blank" rel="noopener" style="color: #4f1b00">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/022d816cecec07de.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f1b00; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Anúncio da coleção&nbsp;↗</span>
+<span class="k-mid" style="color: #4f1b00">18 mil</span>
+<span class="k-sm">curtidas<br>302 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DEpi1HDxrq7/" target="_blank" rel="noopener" style="color: #4f1b00">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/4c4e100e80baaa01.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f1b00; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Bastidores das fotos&nbsp;↗</span>
+<span class="k-mid" style="color: #4f1b00">11 mil</span>
+<span class="k-sm">curtidas<br>127 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DE3St3gMArU/" target="_blank" rel="noopener" style="color: #4f1b00">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/f3d83db49e4c1f40.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f1b00; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Mais colaboração de parceiros&nbsp;↗</span>
+<span class="k-mid" style="color: #4f1b00">6,6 mil</span>
+<span class="k-sm">curtidas<br>145 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DE7ZOuMRgkJ/" target="_blank" rel="noopener" style="color: #4f1b00">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/fa08d1a931f54710.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f1b00; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Dia de lançamento&nbsp;↗</span>
+<span class="k-mid" style="color: #4f1b00">11 mil</span>
+<span class="k-sm">curtidas<br>183 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DE70IC7xsoI/" target="_blank" rel="noopener" style="color: #4f1b00">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/3dfeb02cdd823e1c.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"><span aria-hidden="true" style="position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 999px; background: #fdf6f2; color: #4f1b00; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span></span>
+<span class="k-tit">Live de lançamento&nbsp;↗</span>
+<span class="k-mid" style="color: #4f1b00">3 mil</span>
+<span class="k-sm">curtidas<br>60 comentários</span></a>
+<a class="k-phone" href="https://www.instagram.com/p/DE8r36tMdPq/" target="_blank" rel="noopener" style="color: #4f1b00">
+<span style="position: relative; display: block; padding: 6px; border-radius: 28px; background: var(--coi-black)"><img src="img/eac66d159118ac88.jpg" alt="" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; display: block; object-fit: cover" loading="lazy" decoding="async"></span>
+<span class="k-tit">Depois do lançamento&nbsp;↗</span>
+<span class="k-mid" style="color: #4f1b00">33 mil</span>
+<span class="k-sm">curtidas<br>320 comentários</span></a>
+</div>
+</div>
+<span class="k-sm">Pedidos e brindes: informados pela Natália nas publicações dos lançamentos e pela CÖI. Visualizações, curtidas e comentários públicos do Instagram em 29 de dezembro de 2026.</span>
+</div>
+</section>
+
+<section id="marcas" aria-label="Marcas" class="cw fx" style="background: #fdf6f2; color: #5a5350; display: flex; flex-direction: column; gap: clamp(32px, 4vw, 52px)">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#fdf6f2" d="M0 40C240 120 420 110 640 60S1010 -10 1200 50V121H0Z"></path></svg>
+
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: center; gap: 10px"><span class="nf-tag"><b>07</b>Marcas</span></div>
+<h2 class="k-h2" style="margin: 0; color: #5a5350">Quem já trabalhou com a Nat</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(max(100px, 13%), 1fr)); gap: 24px 16px">
+<div class="k-logo"><img src="img/36657fdf0c348c8f.png" alt="Gocase" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/7185191878a12263.png" alt="Growth" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/a5ebbc8bed3f3646.png" alt="Stanley" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/a592fc9d37aae053.png" alt="Smart Fit" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/109369163d001a2e.png" alt="Nivea" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/14e4a1b7d1838b4b.png" alt="Gatorade" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/7f03867a359861e1.png" alt="Nike" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/1a741840baa64702.png" alt="Desinchá" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/427c0a16f7787b8b.png" alt="Verde Campo" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/430ce6fcb0ce885b.png" alt="Dr. Peanut" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/ce56b55f4c535b1e.png" alt="Copacol" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/f5be56e850e512c3.png" alt="Vizzela" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/302d70546f29ee1b.png" alt="Eucerin" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/66e0e2683e9ffef7.png" alt="Pantene" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/03bb226c4b74b0e7.png" alt="Colgate" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/d3fd10da853e9e2d.png" alt="Assaí" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/54d4e1beeb54cefd.png" alt="Jasmine" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/9dce5931ef26b321.png" alt="Emma" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/7fb5829eb761374c.png" alt="Gelato Borelli" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/f3e9840695f63816.png" alt="Ollie" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/1682c7064800277a.png" alt="I Wanna Sleep" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/1954e2c5999ed539.png" alt="Pink Cheeks" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/d47ad94284886583.png" alt="Hidratei" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/c4af72e958afc229.png" alt="Amis" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/d594c6817b54cad2.svg" alt="iFood" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/c58d6c269411384d.svg" alt="Beep Saúde" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/6eb75d2c79bab9c7.png" alt="Sólides" loading="lazy" decoding="async"></div>
+<div class="k-logo"><img src="img/e945c402cd9c1452.png" alt="RedSilver Panelas" loading="lazy" decoding="async"></div>
+</div>
+</section>
+
+<section id="contato" class="k-ct" style="background: #7ac0ff; color: var(--coi-purple-900)">
+<svg class="w" aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#7ac0ff" d="M0 96C200 110 360 20 600 22S980 100 1200 74V121H0Z"></path></svg>
+<div class="k-ctx" style="min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font: 600 clamp(2.6rem, 6.4vw, 5.75rem)/0.98 var(--font-display); letter-spacing: -0.03em">E aí, vamos trabalhar juntos?</h2>
+<p style="margin: 0; max-width: 32em; font-size: 18px; line-height: 1.55">Conta pra gente o que a sua marca está planejando. A CÖI monta a proposta com formatos, prazos e valores.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="k-btn" href="https://wa.me/5531984629598" target="_blank" rel="noopener" style="background: var(--coi-purple); color: #fff">WhatsApp (31) 98462-9598</a>
+<a class="k-btn" href="mailto:natfreitas@coiassessoria.com.br" style="color: var(--coi-purple-900); box-shadow: inset 0 0 0 2px var(--coi-purple)">natfreitas@coiassessoria.com.br</a>
+</div>
+</div>
+<div aria-hidden="true" class="k-pat k-ctp"></div>
+</section>
+</main>
+
+<footer style="position: relative; background: #7ac0ff; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 28px clamp(16px, 3vw, 40px); font-size: 14px; color: #0b3f8c">
+<span>Natália Freitas · Mídia kit 2027</span>
+<a href="https://www.instagram.com/coiassessoria/" target="_blank" rel="noopener" style="color: #0b3f8c; font-weight: 600">@coiassessoria</a>
+<a href="../" style="color: #0b3f8c; font-weight: 600">← Voltar para o casting</a>
+<a href="#inicio" style="color: #0b3f8c; font-weight: 600">Voltar ao topo ↑</a>
+</footer>
+</div>
+
+
+<p class="coi-atualizado">Dados atualizados em dezembro de 2026.</p>
+</body>
+</html>

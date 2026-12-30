@@ -1,0 +1,44 @@
+{
+  "kits": [
+    {
+      "slug": "deco-passaglia",
+      "nome": "Deco Passaglia",
+      "arroba": "@deco.passaglia",
+      "nicho": "Esporte, moda e lifestyle",
+      "status": "publicado",
+      "atualizadoEm": "2026-12-30",
+      "descricao": "Ultramaratonista, atleta híbrido e criador de conteúdo. Esporte, moda e lifestyle. 185 mil seguidores no Instagram e mais de 390 mil no TikTok.",
+      "artefato": "https://claude.ai/artifact/RMPYP3YUod8Ck6n5tvcEHV",
+      "artefatoId": "c534183a-c0f9-46b7-856c-a55a16effdb8"
+    },
+    {
+      "slug": "natalia-freitas",
+      "nome": "Natália Freitas",
+      "arroba": "@nataliafreitas___",
+      "nicho": "Musculação, alimentação, beleza, humor e opinião",
+      "status": "publicado",
+      "atualizadoEm": "2026-12-30",
+      "descricao": "Fundadora da Natva. Musculação, alimentação, beleza, humor e opinião. 809 mil seguidores no Instagram e 1,5 milhão no TikTok.",
+      "artefato": "https://claude.ai/artifact/CbbcUPSEa9wvXira64g6tW",
+      "artefatoId": "5de924c2-4bea-4259-9b23-1b8a81696687"
+    },
+    {
+      "slug": "rayssa-calazans",
+      "nome": "Rayssa Calazans",
+      "arroba": "@raysscalazans",
+      "nicho": "Receitas, treino, vida saudável e beleza",
+      "status": "publicado",
+      "atualizadoEm": "2026-12-30",
+      "descricao": "Criadora de conteúdo. Receitas, treino, vida saudável e beleza. Mais de 1,5 milhão de seguidores no Instagram e 1,4 milhão no TikTok.",
+      "artefato": "https://claude.ai/artifact/VD6VRHCx8Si31yhKF5i8XQ",
+      "artefatoId": "e47030e7-d7d5-4edc-a295-c6b4e28e82c7"
+    }
+  ],
+  "base": "https://coiassessoria.com.br",
+  "analyticsToken": null,
+  "home": {
+    "nome": "CÖI Assessoria",
+    "descricao": "Marketing de influência. Conheça o casting de criadores representados pela CÖI e acesse o mídia kit de cada talento.",
+    "artefato": "https://claude.ai/artifact/Athm6tpy6xxgxJe57wkHuS"
+  }
+}
