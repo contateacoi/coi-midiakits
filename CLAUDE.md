@@ -42,6 +42,7 @@ kits.json              → slug, nome, @, nicho, status e link do artefato de ca
 index.html             → home (artefato do Claude Design, desenhada por ela)
 sitemap.xml robots.txt → regerados pela pipeline a cada publicação
 .nojekyll              → desliga o Jekyll do GitHub Pages
+CNAME                  → o domínio do site; apagar tira o site do ar
 <slug>/
   index.html           → o mídia kit
   img/<sha1>.jpg       → assets, nomeados pelo hash do conteúdo
